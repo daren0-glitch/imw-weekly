@@ -26,6 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       # 原始碼包同步：只有當 repo 內 engine/_source_version 與 BUNDLE_VER 不同時才還原並 commit。
       # 升級方式＝把新來源包上傳後改這兩行（BUNDLE_URL／BUNDLE_VER）。
@@ -42,8 +44,18 @@ jobs:
             git config user.name "imw-bot"
             git config user.email "actions@users.noreply.github.com"
             git add -A
+            if git diff --cached --quiet; then
+              echo "bundle identical, nothing to commit"
+              exit 0
+            fi
             git commit -m "chore: sync source bundle v$BUNDLE_VER [skip ci]"
-            git push
+            for i in 1 2 3 4; do
+              if git push; then exit 0; fi
+              echo "push rejected, rebase and retry #$i"
+              git pull --rebase --autostash origin main || true
+              sleep 5
+            done
+            echo "::error::source bundle push failed after retries"; exit 1
           else
             echo "source bundle up to date (v$HAVE)"
           fi
@@ -58,7 +70,9 @@ jobs:
       - name: Build report (single snapshot -> HTML/MD/CSV/XLSX/JSON/ZIP)
         env:
           PYTHONIOENCODING: utf-8
-          # 台股／台指期備援（永豐 Shioaji）；未設定 secret 時 adapter 靜默跳過
+          # 台股／台指期備援（永豐 Shioaji）。目前 CI 刻意不安裝 shioaji SDK：
+          # 跨國登入與五年 kbars 回補會拖長建置且易被限流；adapter 在無法使用時靜默跳過。
+          # 需要啟用時，在同一支程式的本機環境 pip install shioaji 即可，程式碼不需改。
           SHIOAJI_API_KEY: ${{ secrets.SHIOAJI_API_KEY }}
           SHIOAJI_SECRET_KEY: ${{ secrets.SHIOAJI_SECRET_KEY }}
         run: python -m engine.run --out site --narrative narrative/latest.json
@@ -68,6 +82,8 @@ jobs:
         with:
           path: site
 
+      # 注意：每週六 08:25 的 AI 敘事 cron 會 push narrative/latest.json，可能與本步的 push 相撞。
+      # 因此 push 失敗一律 rebase 重試（退避 5s，最多 4 次）。
       - name: Commit generated site
         run: |
           git config user.name "imw-bot"
@@ -75,10 +91,16 @@ jobs:
           git add -A site runs
           if git diff --cached --quiet; then
             echo "no change"
-          else
-            git commit -m "report: weekly auto build $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
-            git push
+            exit 0
           fi
+          git commit -m "report: weekly auto build $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for i in 1 2 3 4; do
+            if git push; then exit 0; fi
+            echo "push rejected, rebase and retry #$i"
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          echo "::error::site push failed after retries"; exit 1
 
   deploy:
     needs: build
