@@ -122,17 +122,14 @@ def write_xlsx(snap, path):
         if m.get("error"):
             rows3.append([m["key"], "ERROR", m["error"]])
             continue
-        ma = m.get("ma") or {}
         rows3.append([m.get("name"), m.get("completed_months"),
                       m.get("last_completed_month"), m.get("last_completed_close"),
                       m.get("dif"), m.get("dif_dir"), m.get("dif_bp"),
                       m.get("hist"), m.get("current_month") or "-",
-                      m.get("current_dif"), m.get("current_hist"),
-                      ma.get("ma36"), ma.get("ma60"), ma.get("ma120"), ma.get("ma240")])
+                      m.get("current_dif"), m.get("current_hist")])
     sheet(ws3, ["市場", "完整月數", "最後完成月", "完成月收盤", "月DIF", "DIF方向",
-                "距零軸bp", "月Histogram", "當月", "當月DIF(暫)", "當月Hist(暫)",
-                "MA36", "MA60", "MA120", "MA240"], rows3,
-          [12, 10, 12, 12, 12, 8, 10, 12, 10, 12, 12, 12, 12, 12, 12])
+                "距零軸bp", "月Histogram", "當月", "當月DIF(暫)", "當月Hist(暫)"], rows3,
+          [12, 10, 12, 12, 12, 8, 10, 12, 10, 12, 12])
 
     ws4 = wb.create_sheet("Liquidity")
     rows4 = [[i["name"], i.get("as_of"), i.get("value"), i.get("unit"),
@@ -233,7 +230,7 @@ def write_md(snap, path, base_url=""):
           f"{m.get('bar_count_daily')}日 {m.get('bar_count_weekly')}週／品質 {m.get('quality')}")
     A("")
     A("週線以 ISO 週聚合；週均線為線性加權 WMA；MACD 為 EMA12/26/9（Histogram 未乘2）；"
-      "KD 為 9/3/3 遞迴、K/D 起始 50；月均線為 SMA。收盤型來源不補造 OHLC。")
+      "KD 為 9/3/3 遞迴、K/D 起始 50；均線只看週線 WMA（月均線不採用）；月線只保留 MACD。收盤型來源不補造 OHLC。")
     A("")
     if base_url:
         A(f"線上版：{base_url}")

@@ -2,7 +2,8 @@
 
 Weekly: linear-weighted moving average (LEGACY_WEIGHTED), EMA(12/26/9) MACD with
 Histogram = DIF - Signal (no x2), KD(9,3,3) seeded at 50.
-Monthly: MACD on monthly closes, SMA36/60/120/240 on completed months.
+Monthly: MACD on monthly closes only. Moving averages are weekly-only by
+decision: no monthly SMA36/60/120/240 is computed or reported.
 """
 from __future__ import annotations
 

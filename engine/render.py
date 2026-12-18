@@ -230,27 +230,6 @@ def render_report(snap, prev_reports=None, downloads=None):
     A('<p class="hint">MACD 沿用 EMA12／26／9，Histogram＝DIF−Signal（未乘2）；距零軸以 DIF÷當月收盤×10000 轉 bp，'
       '不可與原始點數混讀。當月未收盤只列暫時讀數。</p>')
 
-    # long monthly MAs
-    A('<h3>長期月均線：10年與20年監控</h3><div class="tablewrap"><table class="mini"><thead><tr>'
-      '<th>市場</th><th>月均線</th><th>數值</th><th>每月斜率</th><th>現價乖離</th><th>完整月數</th><th>狀態</th></tr></thead><tbody>')
-    for m in snap["monthly"]:
-        if m.get("error"):
-            continue
-        for n in (36, 60, 120, 240):
-            ma = (m.get("ma") or {}).get(f"ma{n}")
-            sl = (m.get("ma") or {}).get(f"ma{n}_slope")
-            bias = m.get(f"bias{n}")
-            A('<tr>'
-              f'<td class="name">{esc(m.get("name"))}</td><td>MA{n}</td>'
-              f'<td>{fnum(ma)}</td>'
-              f'<td>{("升 " if (sl or 0) > 0 else "降 ") + fnum(abs(sl) if sl is not None else None)}</td>'
-              f'<td>{("%+.0f%%" % bias) if bias is not None else "-"}</td>'
-              f'<td>{fnum(m.get("completed_months"))}</td>'
-              f'<td>{esc(m.get("last_completed_month") or "")} 收盤固定參考</td></tr>')
-    A('</tbody></table></div>')
-    A('<p class="hint">月均線為已完成月收盤的簡單平均（SMA），與週線沿用的線性加權 WMA 是不同口徑；'
-      '現價乖離＝最新週收盤÷固定月均線−1，分子分母日期不同。</p>')
-
     if nar.get("history_2000_2008"):
         A('<h3>2000／2008：比較訊號，不套用結局</h3>')
         A(f'<p>{nar["history_2000_2008"]}</p>')
@@ -489,7 +468,8 @@ def render_report(snap, prev_reports=None, downloads=None):
     A('<div class="note"><b>計算口徑：</b>週線以各市場原生日資料按 ISO 年／週聚合；週漲跌＝本週末收盤÷前週末收盤−1。'
       '週均線為線性加權移動平均（LEGACY_WEIGHTED，最近一週權重最大）；週 MACD 為 EMA12／26／9，'
       'Histogram＝DIF−Signal 未乘2；週 KD 為 9／3／3 遞迴平滑、K/D 起始 50，至少 26 根真實週 OHLC 才判讀；'
-      '月線 MACD 以月收盤計算，月均線為 SMA。收盤型來源不補造 OHLC。</div>')
+      '均線只看週線：WMA5／10／20／60，不採用月均線（月 SMA 已移除，避免與週線口徑混讀）；'
+      '月線只保留月 MACD（以已完成月收盤計算，當月未收盤僅列暫時讀數）。收盤型來源不補造 OHLC。</div>')
     errs = (snap["meta"].get("errors") or [])
     if errs:
         A('<div class="err"><b>本期缺漏：</b>')

@@ -268,15 +268,7 @@ def compute_monthly(key, as_of):
                       "下降" if out["dif"] is not None and out["dif_prev"] is not None else "-")
     out["zero"] = ("零軸上" if (out["dif"] or 0) >= 0 else "零軸下") if out["dif"] is not None else "-"
 
-    # completed-month SMAs
-    cvals = [m["c"] for m in completed]
-    mas = {}
-    for n in (36, 60, 120, 240):
-        s = calc.sma(cvals, n)
-        mas[f"ma{n}"] = s[-1] if s and s[-1] is not None else None
-        mas[f"ma{n}_slope"] = calc.slope(s)
-    out["ma"] = mas
-    latest_close = out["close_for_bias"] = None
+    # 月線只看 MACD；均線一律用週線 WMA（不計算月 SMA，避免口徑混淆）
     return out
 
 
@@ -507,15 +499,11 @@ def build(as_of=None, narrative=None, out_dir="runs", fetch_extra=True):
             if m.get("error"):
                 errors.append({"monthly": m["key"], "error": m["error"]})
 
-    # bias vs monthly MA240 uses latest weekly close
+    # 口徑決策（使用者指示）：均線只看週線 WMA，月線只保留 MACD，不計算月 SMA／乖離
     for m in monthly:
         mk = per_market.get(m["key"]) or {}
         m["latest_close"] = mk.get("close")
         m["latest_close_date"] = mk.get("as_of")
-        for n in (36, 60, 120, 240):
-            ma = (m.get("ma") or {}).get(f"ma{n}")
-            m[f"bias{n}"] = ((m["latest_close"] / ma - 1) * 100
-                             if (ma and m.get("latest_close")) else None)
 
     for m in monthly:
         m["name"] = next((x["name"] for x in MARKETS if x["key"] == m["key"]), m["key"])
