@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>國際金融市場週報｜歷史報告</title><style>
+:root{--navy:#0f2350;--navy2:#1b3a6b;--gold:#b58a2b;--gold2:#d9b45a;
+--ink:#1c2333;--muted:#6b7280;--line:#e3e7ef;--bg:#f5f7fb;--card:#fff;
+--up:#c0392b;--down:#1d7a46;--warn:#b45309;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.7;font-size:15px}
+a{color:var(--navy2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px 64px}
+header.hero{background:linear-gradient(160deg,#0b1b3d 0%,#16305c 55%,#1f4278 100%);color:#fff;padding:38px 0 26px;border-bottom:4px solid var(--gold)}
+header.hero .eyebrow{letter-spacing:.32em;font-size:12px;color:var(--gold2);text-transform:uppercase}
+header.hero h1{margin:8px 0 6px;font-size:34px;letter-spacing:.04em;font-weight:800}
+header.hero p.sub{margin:0;color:#c9d6ea;font-size:14px}
+.metabar{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:18px;font-size:13px;color:#dbe6f7}
+.metabar b{color:#fff;font-weight:700}
+nav.toc{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin-bottom:22px}
+nav.toc ul{display:flex;gap:4px;list-style:none;margin:0;padding:0 18px;max-width:1180px;margin:0 auto;overflow-x:auto}
+nav.toc a{display:block;padding:12px 12px;font-size:13px;color:var(--navy);white-space:nowrap;border-bottom:2px solid transparent}
+nav.toc a:hover{border-bottom-color:var(--gold);text-decoration:none}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 26px 18px;margin:0 0 22px;box-shadow:0 1px 2px rgba(15,35,80,.04)}
+h2{font-size:23px;margin:0 0 6px;color:var(--navy);letter-spacing:.02em}
+h2 .num{color:var(--gold);font-size:14px;letter-spacing:.2em;display:block;margin-bottom:2px;font-weight:600}
+h3{font-size:17px;margin:22px 0 8px;color:var(--navy2);border-left:4px solid var(--gold);padding-left:10px}
+h4{font-size:15px;margin:16px 0 6px;color:var(--navy2)}
+p.lead{font-size:16px;background:#fbf7ec;border-left:4px solid var(--gold);padding:14px 16px;margin:12px 0 4px;border-radius:0 8px 8px 0}
+.hint{color:var(--muted);font-size:12.5px;margin:6px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.tablewrap table{margin:0}
+thead th{background:var(--navy);color:#fff;font-weight:600;text-align:right;padding:9px 10px;white-space:nowrap;position:sticky;top:0}
+thead th:first-child,tbody td:first-child{text-align:left}
+tbody td{padding:8px 10px;border-top:1px solid var(--line);text-align:right;white-space:nowrap}
+tbody tr:nth-child(even){background:#fafbfe}
+tbody td.name{font-weight:600;color:var(--navy)}
+tbody tr.total td{background:#f3f6fc;font-weight:700}
+.up{color:var(--up)}
+.down{color:var(--down)}
+.flat{color:var(--muted)}
+.badge{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;border:1px solid}
+.b-bear{color:#a33;background:#fdf1f1;border-color:#f3cccc}
+.b-bull{color:#186a3b;background:#eefaf2;border-color:#c6e9d4}
+.b-mid{color:#8a6d1f;background:#fdf8e8;border-color:#f0e2b6}
+.b-na{color:#666;background:#f2f3f5;border-color:#e2e4e8}
+ul.pts{margin:8px 0 4px;padding-left:20px}
+ul.pts li{margin:4px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:12px 0}
+.kpi div{background:#f8fafd;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kpi span{display:block;color:var(--muted);font-size:12px}
+.kpi b{font-size:19px;color:var(--navy);font-variant-numeric:tabular-nums}
+.note{background:#f8fafd;border:1px dashed #cdd6e6;border-radius:10px;padding:12px 14px;font-size:13px;color:#39435a;margin:12px 0}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.dl a{border:1px solid var(--navy2);border-radius:8px;padding:7px 14px;font-size:13.5px;background:#fff}
+.dl a:hover{background:var(--navy);color:#fff;text-decoration:none}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:18px 0 0;line-height:1.9}
+.err{background:#fff7ed;border-left:4px solid var(--warn);padding:10px 14px;font-size:13px;border-radius:0 8px 8px 0}
+table.mini{font-size:12.5px}
+@media (max-width:640px){header.hero h1{font-size:25px}section.card{padding:18px 14px 12px}h2{font-size:20px}}
+@media print{nav.toc{display:none}section.card{break-inside:avoid;box-shadow:none}body{background:#fff}}
+</style></head><body>
+<header class="hero"><div class="wrap"><div class="eyebrow">Global Research · Archive</div>
+<h1>國際金融市場週報</h1><p class="sub">每週六 08:00（Asia/Taipei）自動產出並發布</p>
+<div class="metabar"><span>最新一期 <b>2026-W51｜資料截至 2026-12-18</b></span>
+<span>更新時間 <b>2026-12-18 23:24</b></span></div></div></header>
+<div class="wrap"><section class="card"><h2><span class="num">ARCHIVE</span>歷史報告</h2>
+<div class="tablewrap"><table><thead><tr><th>期別</th><th>資料截至</th><th>報告日</th><th>狀態</th></tr></thead>
+<tbody><tr><td class="name"><a href="imw-v3-2026-W51/index.html">2026-W51｜資料截至 2026-12-18</a></td><td>2026-12-18</td><td>2026-12-19</td><td>OK</td></tr></tbody></table></div>
+<p class="hint">每期為獨立快照；歷史報告正文保持不可變，修訂另立 revision。</p>
+</section><footer>引擎 IMW-IND-3.0.0 · 本頁自動生成</footer></div></body></html>
