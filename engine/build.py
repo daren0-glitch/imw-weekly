@@ -12,7 +12,7 @@ from . import calc, providers
 from .universe import CORE_SIX, EXTRA, MARKETS, MONTHLY_SYMBOL
 from .util import FetchError, iso_week, parse_date, to_float
 
-ENGINE_VERSION = "IMW-IND-3.0.0"
+ENGINE_VERSION = "IMW-IND-3.0.1"
 TPE = timezone(timedelta(hours=8))
 
 
