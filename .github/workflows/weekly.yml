@@ -27,18 +27,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # 首次執行：repo 內尚無 engine/，從一次性來源包還原原始碼後 commit
-      - name: Bootstrap source (first run only)
+      # 原始碼包同步：只有當 repo 內 engine/_source_version 與 BUNDLE_VER 不同時才還原並 commit。
+      # 升級方式＝把新來源包上傳後改這兩行（BUNDLE_URL／BUNDLE_VER）。
+      - name: Sync source bundle
+        env:
+          BUNDLE_URL: "https://aka.doubaocdn.com/s/WX1gFvK2sZ"
+          BUNDLE_VER: "2"
         run: |
-          if [ ! -f engine/build.py ]; then
-            echo "bootstrap: fetching source bundle"
-            curl -fsSL -o /tmp/src.zip "https://aka.doubaocdn.com/s/DXxTcDtMUk"
+          HAVE="$(cat engine/_source_version 2>/dev/null | tr -d '[:space:]')"
+          if [ "$HAVE" != "$BUNDLE_VER" ]; then
+            echo "sync source bundle v$BUNDLE_VER (have: ${HAVE:-none})"
+            curl -fsSL -o /tmp/src.zip "$BUNDLE_URL"
             unzip -oq /tmp/src.zip -d .
             git config user.name "imw-bot"
             git config user.email "actions@users.noreply.github.com"
             git add -A
-            git commit -m "chore: bootstrap engine source [skip ci]"
+            git commit -m "chore: sync source bundle v$BUNDLE_VER [skip ci]"
             git push
+          else
+            echo "source bundle up to date (v$HAVE)"
           fi
 
       - uses: actions/setup-python@v5
