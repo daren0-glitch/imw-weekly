@@ -31,8 +31,8 @@ jobs:
       # 升級方式＝把新來源包上傳後改這兩行（BUNDLE_URL／BUNDLE_VER）。
       - name: Sync source bundle
         env:
-          BUNDLE_URL: "https://aka.doubaocdn.com/s/WX1gFvK2sZ"
-          BUNDLE_VER: "2"
+          BUNDLE_URL: "https://aka.doubaocdn.com/s/j2adnAKhLF"
+          BUNDLE_VER: "3"
         run: |
           HAVE="$(cat engine/_source_version 2>/dev/null | tr -d '[:space:]')"
           if [ "$HAVE" != "$BUNDLE_VER" ]; then
