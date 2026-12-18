@@ -64,6 +64,21 @@ def main(argv=None):
     print(f"[run] build as_of={as_of} narrative={'yes' if narrative else 'no'}")
     snap = B.build(as_of=as_of, narrative=narrative, fetch_extra=not args.no_extra)
     meta = snap["meta"]
+
+    # ---- narrative freshness guard ---------------------------------------
+    # narrative/latest.json 由上層 DBW 排程每週寫入，帶 "week"（ISO 週，如 2026-W51）。
+    # 若週次與本期報告不一致（例如本週數字先出、敘事尚未更新），寧可退回規則化文字，
+    # 也不要把上一週的 AI 敘事貼在本週數據上。
+    if narrative:
+        got_week = str(narrative.get("week") or "").strip()
+        if got_week and got_week != meta["report_week"]:
+            print(f"[run] narrative week={got_week} != report_week={meta['report_week']} -> skipped")
+            snap["narrative"] = {}
+            meta["narrative_status"] = f"skipped_stale({got_week})"
+        else:
+            meta["narrative_status"] = "applied" if got_week else "applied_no_week"
+    else:
+        meta["narrative_status"] = "none"
     snap["meta"]["render_time"] = datetime.now(TPE).strftime("%Y-%m-%d %H:%M:%S")
 
     week = meta["report_week"]
