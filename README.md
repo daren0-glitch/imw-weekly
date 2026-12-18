@@ -2,9 +2,9 @@
 
 每週六 08:00（Asia/Taipei）自動出稿的國際市場週報。數字全部由腳本從公開免費端點取得並計算，敘事（結論／風險推論）由編輯或 AI 每週寫入 `narrative/latest.json`；兩者結合成一份固定格式的公開 HTML 報告。
 
-- 最新一期（固定網址）：`https://<owner>.github.io/<repo>/`
-- 單期固定網址：`https://<owner>.github.io/<repo>/imw-v3-YYYY-Www/`
-- 歷史封存：`https://<owner>.github.io/<repo>/archive.html`
+- 最新一期（固定網址）：`https://daren0-glitch.github.io/imw-weekly/`
+- 單期固定網址：`https://daren0-glitch.github.io/imw-weekly/imw-v3-YYYY-Www/`
+- 歷史封存：`https://daren0-glitch.github.io/imw-weekly/archive.html`
 - 機器可讀索引：`/latest.json`
 
 ## 產出結構
@@ -23,10 +23,23 @@
 
 ## 每週流程
 
-1. GitHub Actions：`cron 0 0 * * 6`（UTC）＝ 週六 08:00 台北。
-2. `python -m engine.run --out site --narrative narrative/latest.json`
-3. 上傳 `site/` 為 Pages artifact → 部署；同時由機器人 commit `site/`、`runs/` 回 repo，保留歷史。
-4. 單期頁面不可變（immutable），首頁 `index.html` 永遠是最新一期。
+1. GitHub Actions `weekly-report`：`cron 0 0 * * 6`（UTC）＝ 週六 08:00 台北。兩段式：
+   - 08:00 數字層：`python -m engine.run --out site --narrative narrative/latest.json` → 上傳 Pages artifact → 部署 → 機器人 commit `site/`、`runs/` 回 repo。
+   - 08:25 敘事層：DBW 雲端排程讀 `site/latest.json`＋`site/imw-v3-<週>/report.json`，寫 `narrative/latest.json` 並 push；該 push 觸發同一個 workflow 重建，約 08:35 補上當週 AI 敘事。
+2. 單期頁面不可變（immutable），首頁 `index.html` 永遠是最新一期。
+3. `narrative/latest.json` 必須帶 `"week": "YYYY-Www"`；與本期報告週次不一致時，引擎會整份棄用並在 `meta.json` 記 `narrative_status=skipped_stale(…)`，避免上週敘事貼在本週數字上。
+4. push 撞版（敘事 commit 與建置 commit 同時發生）由 workflow 內的 rebase 重試（最多 4 次）吸收。
+
+## 運維要點
+
+| 項目 | 設定 |
+|---|---|
+| Pages | Settings → Pages → Source = **GitHub Actions**（已啟用，網址 `https://daren0-glitch.github.io/imw-weekly/`） |
+| Secrets | `SHIOAJI_API_KEY`、`SHIOAJI_SECRET_KEY`（Settings → Secrets and variables → Actions） |
+| 來源包 | `engine/_source_version` 與 workflow 的 `BUNDLE_URL`／`BUNDLE_VER` 比對，不同才 `curl+unzip` 還原並 commit；升版＝換這兩個值 |
+| 工作流檔 | `.github/workflows/weekly.yml`；改它或 `engine/**`、`narrative/**` 都會觸發一次重建 |
+| Shioaji | 金鑰已進 repo secrets；**CI 刻意不安裝 shioaji SDK**（跨國登入與五年 kbars 回補會拖長建置且易被限流），adapter 取不到時靜默跳過。要啟用備援請在本機 `pip install shioaji` 後跑同一支 `engine.run`，程式不需改 |
+| 引擎版本 | `IMW-IND-3.0.1`（3.0.1 加入敘事週次守衛與 push 重試） |
 
 ## 目錄
 
@@ -40,7 +53,7 @@ engine/
   render.py     HTML 渲染（含無敘事時的規則化兜底）
   export.py     MD/CSV/XLSX/JSON/ZIP
   run.py        CLI 編排：build → export → render → site
-narrative/latest.json   每週敘事（人工／AI 撰寫）
+narrative/latest.json   每週敘事（人工／AI 撰寫，帶 week）
 site/                   產出（由 Action 寫回）
 runs/                   每次執行的機器可讀紀錄
 ```
