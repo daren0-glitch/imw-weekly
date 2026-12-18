@@ -1,15 +1,15 @@
 {
  "report_date": "2026-12-19",
  "data_as_of": "2026-12-18",
- "last_updated": "2026-12-18 23:24",
+ "last_updated": "2026-12-18 23:31",
  "last_updated_tz": "Asia/Taipei",
  "report_week": "2026-W51",
  "report_id": "imw-v3-2026-W51",
- "snapshot_id": "20261218T152407Z-45ba1af9-weekly",
- "run_id": "run-20261218T152407Z-45ba1af9",
+ "snapshot_id": "20261218T153145Z-858fea0a-weekly",
+ "run_id": "run-20261218T153145Z-858fea0a",
  "engine_version": "IMW-IND-3.0.0",
- "fetch_timestamp_utc": "2026-12-18T15:24:07Z",
+ "fetch_timestamp_utc": "2026-12-18T15:31:45Z",
  "status": "OK",
  "errors": [],
- "render_time": "2026-12-18 23:25:56"
+ "render_time": "2026-12-18 23:34:05"
 }
