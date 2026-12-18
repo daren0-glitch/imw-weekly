@@ -51,6 +51,9 @@ jobs:
       - name: Build report (single snapshot -> HTML/MD/CSV/XLSX/JSON/ZIP)
         env:
           PYTHONIOENCODING: utf-8
+          # 台股／台指期備援（永豐 Shioaji）；未設定 secret 時 adapter 靜默跳過
+          SHIOAJI_API_KEY: ${{ secrets.SHIOAJI_API_KEY }}
+          SHIOAJI_SECRET_KEY: ${{ secrets.SHIOAJI_SECRET_KEY }}
         run: python -m engine.run --out site --narrative narrative/latest.json
 
       # 先固定 Pages artifact，再由機器人把 site/ 與 runs/ 寫回 repo（保留歷史週報）
