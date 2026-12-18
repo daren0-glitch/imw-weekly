@@ -1,0 +1,81 @@
+name: weekly-report
+
+# 每週六 08:00（Asia/Taipei）＝ 週六 00:00 UTC
+on:
+  schedule:
+    - cron: "0 0 * * 6"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "engine/**"
+      - "narrative/**"
+      - ".github/workflows/weekly.yml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # 首次執行：repo 內尚無 engine/，從一次性來源包還原原始碼後 commit
+      - name: Bootstrap source (first run only)
+        run: |
+          if [ ! -f engine/build.py ]; then
+            echo "bootstrap: fetching source bundle"
+            curl -fsSL -o /tmp/src.zip "https://aka.doubaocdn.com/s/DXxTcDtMUk"
+            unzip -oq /tmp/src.zip -d .
+            git config user.name "imw-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add -A
+            git commit -m "chore: bootstrap engine source [skip ci]"
+            git push
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Build report (single snapshot -> HTML/MD/CSV/XLSX/JSON/ZIP)
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python -m engine.run --out site --narrative narrative/latest.json
+
+      # 先固定 Pages artifact，再由機器人把 site/ 與 runs/ 寫回 repo（保留歷史週報）
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Commit generated site
+        run: |
+          git config user.name "imw-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A site runs
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "report: weekly auto build $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+            git push
+          fi
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
