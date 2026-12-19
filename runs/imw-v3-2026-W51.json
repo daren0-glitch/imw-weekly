@@ -1,9 +1,9 @@
 {
- "run_id": "run-20261218T161224Z-49ea1c8a",
- "snapshot_id": "20261218T161224Z-49ea1c8a-weekly",
+ "run_id": "run-20261219T003722Z-cf8e54bc",
+ "snapshot_id": "20261219T003722Z-cf8e54bc-weekly",
  "as_of": "2026-12-18",
  "status": "OK",
  "errors": [],
  "xlsx": true,
- "generated_at": "2026-12-18T16:12:24Z"
+ "generated_at": "2026-12-19T00:37:22Z"
 }
