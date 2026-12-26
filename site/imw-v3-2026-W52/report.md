@@ -2,9 +2,9 @@
 
 - Report Date：2026-12-26
 - Data As-of Date：2026-12-25
-- Last Updated：2026-12-26 12:14（Asia/Taipei）
+- Last Updated：2026-12-26 15:32（Asia/Taipei）
 - Report ID：imw-v3-2026-W52
-- Snapshot ID：20261226T041455Z-648757ea-weekly
+- Snapshot ID：20261226T073249Z-648757ea-weekly
 - 狀態：OK
 
 ## 本週一句話結論
