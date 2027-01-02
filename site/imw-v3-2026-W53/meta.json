@@ -1,0 +1,25 @@
+{
+ "report_date": "2027-01-02",
+ "data_as_of": "2026-12-31",
+ "last_updated": "2027-01-02 12:33",
+ "last_updated_tz": "Asia/Taipei",
+ "report_week": "2026-W53",
+ "report_id": "imw-v3-2026-W53",
+ "snapshot_id": "20270102T043320Z-8a86306c-weekly",
+ "run_id": "run-20270102T043320Z-8a86306c",
+ "engine_version": "IMW-IND-3.0.1",
+ "fetch_timestamp_utc": "2027-01-02T04:33:20Z",
+ "status": "PARTIAL_SUCCESS",
+ "errors": [
+  {
+   "market": "US2Y",
+   "error": "FetchError: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2015-01-01&coed=2027-01-02 -> TimeoutError: The read operation timed out"
+  },
+  {
+   "market": "US10Y",
+   "error": "FetchError: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2015-01-01&coed=2027-01-02 -> TimeoutError: The read operation timed out"
+  }
+ ],
+ "narrative_status": "skipped_stale(2026-W52)",
+ "render_time": "2027-01-02 12:34:52"
+}

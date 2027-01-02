@@ -1,11 +1,11 @@
 {
- "report_id": "imw-v3-2026-W52",
- "report_week": "2026-W52",
- "report_date": "2026-12-26",
- "data_as_of": "2026-12-25",
- "last_updated": "2026-12-26 15:32",
- "status": "OK",
- "url": "imw-v3-2026-W52/",
- "snapshot_id": "20261226T073249Z-648757ea-weekly",
+ "report_id": "imw-v3-2026-W53",
+ "report_week": "2026-W53",
+ "report_date": "2027-01-02",
+ "data_as_of": "2026-12-31",
+ "last_updated": "2027-01-02 12:33",
+ "status": "PARTIAL_SUCCESS",
+ "url": "imw-v3-2026-W53/",
+ "snapshot_id": "20270102T043320Z-8a86306c-weekly",
  "engine_version": "IMW-IND-3.0.1"
 }

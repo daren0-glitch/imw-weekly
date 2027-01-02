@@ -1,0 +1,18 @@
+{
+ "run_id": "run-20270102T043320Z-8a86306c",
+ "snapshot_id": "20270102T043320Z-8a86306c-weekly",
+ "as_of": "2026-12-31",
+ "status": "PARTIAL_SUCCESS",
+ "errors": [
+  {
+   "market": "US2Y",
+   "error": "FetchError: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2015-01-01&coed=2027-01-02 -> TimeoutError: The read operation timed out"
+  },
+  {
+   "market": "US10Y",
+   "error": "FetchError: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2015-01-01&coed=2027-01-02 -> TimeoutError: The read operation timed out"
+  }
+ ],
+ "xlsx": true,
+ "generated_at": "2027-01-02T04:33:20Z"
+}

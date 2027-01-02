@@ -1,0 +1,3147 @@
+{
+ "meta": {
+  "report_date": "2027-01-02",
+  "data_as_of": "2026-12-31",
+  "last_updated": "2027-01-02 12:33",
+  "last_updated_tz": "Asia/Taipei",
+  "report_week": "2026-W53",
+  "report_id": "imw-v3-2026-W53",
+  "snapshot_id": "20270102T043320Z-8a86306c-weekly",
+  "run_id": "run-20270102T043320Z-8a86306c",
+  "engine_version": "IMW-IND-3.0.1",
+  "fetch_timestamp_utc": "2027-01-02T04:33:20Z",
+  "status": "PARTIAL_SUCCESS",
+  "errors": [
+   {
+    "market": "US2Y",
+    "error": "FetchError: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2015-01-01&coed=2027-01-02 -> TimeoutError: The read operation timed out"
+   },
+   {
+    "market": "US10Y",
+    "error": "FetchError: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2015-01-01&coed=2027-01-02 -> TimeoutError: The read operation timed out"
+   }
+  ],
+  "narrative_status": "skipped_stale(2026-W52)",
+  "render_time": "2027-01-02 12:34:52"
+ },
+ "markets": [
+  {
+   "key": "TAIEX",
+   "name": "台灣加權",
+   "group": "A",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1211,
+   "bar_count_weekly": 257,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 38835.26953125,
+   "week_open": 37965.7109375,
+   "week_high": 39122.55859375,
+   "week_low": 37208.2890625,
+   "week_volume": 11769200.0,
+   "history_start": "2022-01-03",
+   "week_chg_pct": 2.090561492342813,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 38416.05364583333,
+    "wma5_slope": 40.86796874999709,
+    "wma5_pos": "價上",
+    "wma10": 38872.86221590909,
+    "wma10_slope": -288.617116477275,
+    "wma10_pos": "價下",
+    "wma20": 41489.50894717262,
+    "wma20_slope": -465.37985491071595,
+    "wma20_pos": "價下",
+    "wma60": 41645.3829331028,
+    "wma60_slope": 9.759069757514226,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "升"
+   },
+   "macd": {
+    "dif": -1072.0974153378047,
+    "dea": -42.8206345946507,
+    "hist": -1029.276780743154,
+    "dif_prev": -990.4376630413099,
+    "dif_dir": "下降",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -1306.5654660560772,
+     -1204.9362236324478,
+     -1029.276780743154
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 29.9538449793808,
+    "d": 28.62601899189454,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週黃金交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 49968.921875,
+    "low": 34847.87890625,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 11769200.0,
+    "avg7": 19912228.57142857,
+    "shrink": true
+   },
+   "regime": "偏空",
+   "value": 38835.26953125,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -21.24810513360763,
+    "week_close_high": 49313.44140625
+   },
+   "note": "K值回升，但DIF續降；週收仍在20週線下，修復尚待確認。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "TWD",
+    "exchange": "Taiwan",
+    "instrument": "INDEX"
+   }
+  },
+  {
+   "key": "TPEX",
+   "name": "台灣櫃買 TPEX",
+   "group": "A",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 789,
+   "bar_count_weekly": 168,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 302.22,
+   "week_open": 289.2,
+   "week_high": 304.45,
+   "week_low": 280.22,
+   "week_volume": null,
+   "history_start": "2023-10-02",
+   "week_chg_pct": 4.134794293983868,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 298.11733333333336,
+    "wma5_slope": 1.7566666666667174,
+    "wma5_pos": "價上",
+    "wma10": 299.3705454545455,
+    "wma10_slope": -2.2589090909090146,
+    "wma10_pos": "價上",
+    "wma20": 330.85857142857145,
+    "wma20_slope": -5.57457142857146,
+    "wma20_pos": "價下",
+    "wma60": 361.07998907103826,
+    "wma60_slope": -1.4334972677596056,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -23.87990072628952,
+    "dea": -15.114460629541364,
+    "hist": -8.765440096748156,
+    "dif_prev": -23.92198101315853,
+    "dif_dir": "上升",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -12.232535988440254,
+     -10.998880407804204,
+     -8.765440096748156
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 30.7107196856457,
+    "d": 27.368380843080267,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 435.72,
+    "low": 253.74,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": false
+   },
+   "regime": "偏空",
+   "value": 302.22,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -32.39833579385317,
+    "week_close_high": 447.06
+   },
+   "note": "週收仍在20週線下，但DIF回升，修復訊號待確認。",
+   "provider": "tpex",
+   "source_url": "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx?date=2023%2F10%2F01&response=json",
+   "symbol_meta": null
+  },
+  {
+   "key": "SOX",
+   "name": "費城半導體 SOX",
+   "group": "A",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1254,
+   "bar_count_weekly": 261,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 9339.919921875,
+   "week_open": 9615.400390625,
+   "week_high": 9866.0302734375,
+   "week_low": 9257.599609375,
+   "week_volume": 0.0,
+   "history_start": "2022-01-03",
+   "week_chg_pct": -4.139584616272806,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 9596.932682291666,
+    "wma5_slope": -63.67272135416715,
+    "wma5_pos": "價下",
+    "wma10": 9499.448401988637,
+    "wma10_slope": -66.70747514204595,
+    "wma10_pos": "價下",
+    "wma20": 10152.976781063988,
+    "wma20_slope": -147.1097702752977,
+    "wma20_pos": "價下",
+    "wma60": 10706.106427969176,
+    "wma60_slope": -19.94037445568756,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -469.5145968572797,
+    "dea": -263.58235853841086,
+    "hist": -205.93223831886883,
+    "dif_prev": -442.6330531343374,
+    "dif_dir": "下降",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -288.4846040948613,
+     -230.53375417564376,
+     -205.93223831886883
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 39.26237557089182,
+    "d": 32.515415882967055,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 13349.9599609375,
+    "low": 8129.240234375,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": false
+   },
+   "regime": "偏空",
+   "value": 9339.919921875,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -34.87614686739049,
+    "week_close_high": 14341.7802734375
+   },
+   "note": "K值回升，但DIF續降；週收仍在20週線下，修復尚待確認。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "USD",
+    "exchange": "Nasdaq GIDS",
+    "instrument": "INDEX"
+   }
+  },
+  {
+   "key": "KOSPI",
+   "name": "韓國 KOSPI",
+   "group": "A",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1220,
+   "bar_count_weekly": 262,
+   "as_of": "2026-12-30",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 3,
+   "close": 5177.7998046875,
+   "week_open": 5173.2001953125,
+   "week_high": 5239.77001953125,
+   "week_low": 5125.490234375,
+   "week_volume": 564800.0,
+   "history_start": "2021-12-30",
+   "week_chg_pct": -1.308134651454318,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 5179.756608072917,
+    "wma5_slope": 18.035937499999818,
+    "wma5_pos": "價下",
+    "wma10": 5143.258132102273,
+    "wma10_slope": -6.212393465909372,
+    "wma10_pos": "價上",
+    "wma20": 5495.470063709077,
+    "wma20_slope": -76.73068498883913,
+    "wma20_pos": "價下",
+    "wma60": 6230.531110719775,
+    "wma60_slope": -25.984356455985107,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -417.3142583552644,
+    "dea": -338.17073609880816,
+    "hist": -79.14352225645627,
+    "dif_prev": -425.9448786828234,
+    "dif_dir": "上升",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -146.25809661104165,
+     -107.56002314812929,
+     -79.14352225645627
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 36.04896231843858,
+    "d": 28.991681231799497,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 7044.669921875,
+    "low": 4586.7998046875,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 564800.0,
+    "avg7": null,
+    "shrink": null
+   },
+   "regime": "偏空",
+   "value": 5177.7998046875,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -42.802036920807815,
+    "week_close_high": 9052.419921875
+   },
+   "note": "週收仍在20週線下，但DIF回升，修復訊號待確認。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "KRW",
+    "exchange": "KSE",
+    "instrument": "INDEX"
+   }
+  },
+  {
+   "key": "NDX",
+   "name": "Nasdaq-100 NDX",
+   "group": "A",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1254,
+   "bar_count_weekly": 261,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 27264.359375,
+   "week_open": 27814.029296875,
+   "week_high": 27949.279296875,
+   "week_low": 27027.939453125,
+   "week_volume": 30219860000.0,
+   "history_start": "2022-01-03",
+   "week_chg_pct": -2.6394919665831518,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 27422.480338541667,
+    "wma5_slope": 37.12643229166861,
+    "wma5_pos": "價下",
+    "wma10": 27141.7359375,
+    "wma10_slope": -7.752663352272066,
+    "wma10_pos": "價上",
+    "wma20": 27846.18668154762,
+    "wma20_slope": -126.7369233630925,
+    "wma20_pos": "價下",
+    "wma60": 28065.389531036544,
+    "wma60_slope": -1.186206454916828,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -337.2475787441217,
+    "dea": -138.40832461754536,
+    "hist": -198.83925412657635,
+    "dif_prev": -325.0907557139326,
+    "dif_dir": "下降",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -350.5041349888455,
+     -236.3922446280313,
+     -198.83925412657635
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 49.697026871756165,
+    "d": 39.31384058042593,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 31361.369140625,
+    "low": 24910.48046875,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 30219860000.0,
+    "avg7": null,
+    "shrink": null
+   },
+   "regime": "偏空",
+   "value": 27264.359375,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -11.71768737921094,
+    "week_close_high": 30883.150390625
+   },
+   "note": "K值回升，但DIF續降；週收仍在20週線下，修復尚待確認。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "USD",
+    "exchange": "Nasdaq GIDS",
+    "instrument": "INDEX"
+   }
+  },
+  {
+   "key": "IXIC",
+   "name": "Nasdaq 綜合",
+   "group": "A",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1254,
+   "bar_count_weekly": 261,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 24493.169921875,
+   "week_open": 25031.8203125,
+   "week_high": 25114.650390625,
+   "week_low": 24283.19921875,
+   "week_volume": 30219860000.0,
+   "history_start": "2022-01-03",
+   "week_chg_pct": -2.7552956884249524,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 24616.112760416665,
+    "wma5_slope": 32.41861979166424,
+    "wma5_pos": "價下",
+    "wma10": 24401.472407670455,
+    "wma10_slope": -14.066193181817653,
+    "wma10_pos": "價上",
+    "wma20": 24987.881742931546,
+    "wma20_slope": -106.10633370536016,
+    "wma20_pos": "價下",
+    "wma60": 25154.935566086064,
+    "wma60_slope": -3.5295519552601036,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -272.0211031502622,
+    "dea": -106.43909712844255,
+    "hist": -165.58200602181967,
+    "dif_prev": -260.7536552077836,
+    "dif_dir": "下降",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -297.12326275866434,
+     -195.71005958479594,
+     -165.58200602181967
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 48.688695317924655,
+    "d": 39.14477378162212,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 27722.75,
+    "low": 22513.009765625,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 30219860000.0,
+    "avg7": null,
+    "shrink": null
+   },
+   "regime": "偏空",
+   "value": 24493.169921875,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -10.498363520367837,
+    "week_close_high": 27366.169921875
+   },
+   "note": "K值回升，但DIF續降；週收仍在20週線下，修復尚待確認。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "USD",
+    "exchange": "Nasdaq GIDS",
+    "instrument": "INDEX"
+   }
+  },
+  {
+   "key": "N225",
+   "name": "日經225",
+   "group": "A",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1221,
+   "bar_count_weekly": 262,
+   "as_of": "2026-12-30",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 3,
+   "close": 61060.4609375,
+   "week_open": 60102.01171875,
+   "week_high": 61155.05859375,
+   "week_low": 59787.44921875,
+   "week_volume": 384400000.0,
+   "history_start": "2021-12-30",
+   "week_chg_pct": 1.3535087497479337,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 60186.89765625,
+    "wma5_slope": 556.9643229166686,
+    "wma5_pos": "價上",
+    "wma10": 59639.60482954545,
+    "wma10_slope": 230.17691761363676,
+    "wma10_pos": "價上",
+    "wma20": 61246.56904761905,
+    "wma20_slope": -195.00706845238165,
+    "wma20_pos": "價下",
+    "wma60": 62207.18985869194,
+    "wma60_slope": 44.87382599044213,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "升"
+   },
+   "macd": {
+    "dif": -898.0524669807783,
+    "dea": -403.76678801961145,
+    "hist": -494.2856789611668,
+    "dif_prev": -989.375063837957,
+    "dif_dir": "上升",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -905.6197785083593,
+     -709.1796955586373,
+     -494.2856789611668
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 43.01068182152749,
+    "d": 31.53411451454178,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 70798.6171875,
+    "low": 56436.6484375,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 384400000.0,
+    "avg7": 856371428.5714285,
+    "shrink": true
+   },
+   "regime": "偏空",
+   "value": 61060.4609375,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -14.301182630541554,
+    "week_close_high": 71250.0625
+   },
+   "note": "週收仍在20週線下，但DIF回升，修復訊號待確認。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "JPY",
+    "exchange": "Osaka",
+    "instrument": "INDEX"
+   }
+  },
+  {
+   "key": "SHCOMP",
+   "name": "上證綜合",
+   "group": "B",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1300,
+   "bar_count_weekly": 275,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 3610.972,
+   "week_open": 3548.468,
+   "week_high": 3616.709,
+   "week_low": 3545.269,
+   "week_volume": 167207547900.0,
+   "history_start": "2021-08-20",
+   "week_chg_pct": 1.4963163381666478,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 3601.460866666667,
+    "wma5_slope": 1.540599999999813,
+    "wma5_pos": "價上",
+    "wma10": 3603.1114545454548,
+    "wma10_slope": -0.5244727272724958,
+    "wma10_pos": "價上",
+    "wma20": 3659.8129095238096,
+    "wma20_slope": -12.830599999999777,
+    "wma20_pos": "價下",
+    "wma60": 3845.400630054645,
+    "wma60_slope": -10.157633333333706,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -93.04400820765295,
+    "dea": -87.82017826597657,
+    "hist": -5.223829941676385,
+    "dif_prev": -96.70208687393597,
+    "dif_dir": "上升",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -10.577004487158007,
+     -10.187866093378503,
+     -5.223829941676385
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 48.661324404709326,
+    "d": 39.637629573035596,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 3864.118,
+    "low": 3455.036,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 167207547900.0,
+    "avg7": 232201281342.85715,
+    "shrink": true
+   },
+   "regime": "偏空",
+   "value": 3610.972,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -13.612118033891296,
+    "week_close_high": 4179.952
+   },
+   "note": "週收仍在20週線下，但DIF回升，修復訊號待確認。",
+   "provider": "sina",
+   "source_url": "https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh000001&scale=240&ma=no&datalen=1300",
+   "symbol_meta": null
+  },
+  {
+   "key": "SZCOMP",
+   "name": "深圳成指",
+   "group": "B",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1300,
+   "bar_count_weekly": 275,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 10497.769,
+   "week_open": 10262.563,
+   "week_high": 10517.384,
+   "week_low": 10220.182,
+   "week_volume": 200962626821.0,
+   "history_start": "2021-08-20",
+   "week_chg_pct": 1.8207083901508492,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 10531.098333333333,
+    "wma5_slope": -49.54613333333509,
+    "wma5_pos": "價下",
+    "wma10": 10613.32301818182,
+    "wma10_slope": -57.50750909090675,
+    "wma10_pos": "價下",
+    "wma20": 11201.091585714286,
+    "wma20_slope": -151.73698571428577,
+    "wma20_pos": "價下",
+    "wma60": 13033.621249180327,
+    "wma60_slope": -99.87886775956395,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -959.9261869400834,
+    "dea": -874.3771107417034,
+    "hist": -85.54907619838002,
+    "dif_prev": -976.8541612196041,
+    "dif_dir": "上升",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -143.11496059931085,
+     -123.8643195274957,
+     -85.54907619838002
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 26.439933314986014,
+    "d": 22.306880523182457,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 12984.951,
+    "low": 9979.057,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 200962626821.0,
+    "avg7": 284716127925.4286,
+    "shrink": true
+   },
+   "regime": "偏空",
+   "value": 10497.769,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -34.51460204300473,
+    "week_close_high": 16030.702
+   },
+   "note": "週收仍在20週線下，但DIF回升，修復訊號待確認。",
+   "provider": "sina",
+   "source_url": "https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sz399001&scale=240&ma=no&datalen=1300",
+   "symbol_meta": null
+  },
+  {
+   "key": "HSI",
+   "name": "恒生指數",
+   "group": "B",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1400,
+   "bar_count_weekly": 297,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 22773.481,
+   "week_open": 22653.631,
+   "week_high": 22797.34,
+   "week_low": 22330.91,
+   "week_volume": 574813965606.0,
+   "history_start": "2021-04-27",
+   "week_chg_pct": 0.33515277734332827,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 22493.620533333335,
+    "wma5_slope": 131.2436000000016,
+    "wma5_pos": "價上",
+    "wma10": 22610.538363636362,
+    "wma10_slope": -19.672545454548526,
+    "wma10_pos": "價上",
+    "wma20": 23156.330085714286,
+    "wma20_slope": -105.45770476190228,
+    "wma20_pos": "價下",
+    "wma60": 24381.373990163935,
+    "wma60_slope": -74.75188579234964,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -700.9282667471161,
+    "dea": -609.4742263121209,
+    "hist": -91.45404043499525,
+    "dif_prev": -733.5267108511107,
+    "dif_dir": "上升",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -206.83757162639404,
+     -146.91599464773867,
+     -91.45404043499525
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 24.526830873557767,
+    "d": 21.18338665625654,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 24871.92,
+    "low": 21714.369,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 574813965606.0,
+    "avg7": 958984527696.7142,
+    "shrink": true
+   },
+   "regime": "偏空",
+   "value": 22773.481,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -16.845983999260383,
+    "week_close_high": 27387.109
+   },
+   "note": "週收仍在20週線下，但DIF回升，修復訊號待確認。",
+   "provider": "tencent",
+   "source_url": "https://web.ifzq.gtimg.cn/appstock/app/hkfqkline/get?param=hkHSI,day,,,1400,qfq",
+   "symbol_meta": null
+  },
+  {
+   "key": "HSTECH",
+   "name": "恒生科技",
+   "group": "B",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1400,
+   "bar_count_weekly": 297,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 3528.55,
+   "week_open": 3608.31,
+   "week_high": 3608.31,
+   "week_low": 3482.7,
+   "week_volume": 177675459320.0,
+   "history_start": "2021-04-27",
+   "week_chg_pct": -2.574148623052752,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 3558.5153333333337,
+    "wma5_slope": -13.26933333333318,
+    "wma5_pos": "價下",
+    "wma10": 3593.180363636364,
+    "wma10_slope": -28.825636363636022,
+    "wma10_pos": "價下",
+    "wma20": 3781.6585714285716,
+    "wma20_slope": -49.76433333333307,
+    "wma20_pos": "價下",
+    "wma60": 4371.653775956284,
+    "wma60_slope": -40.65227868852435,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -318.9447791823236,
+    "dea": -303.4980633377965,
+    "hist": -15.446715844527091,
+    "dif_prev": -322.93963932258475,
+    "dif_dir": "上升",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -39.02316814400547,
+     -23.303254945920003,
+     -15.446715844527091
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 22.520123161260294,
+    "d": 20.734136417376124,
+    "k_dir": "下降",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 4251.54,
+    "low": 3367.15,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 177675459320.0,
+    "avg7": null,
+    "shrink": null
+   },
+   "regime": "偏空",
+   "value": 3528.55,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -39.39469408365939,
+    "week_close_high": 5822.18
+   },
+   "note": "週收仍在20週線下，但DIF回升，修復訊號待確認。",
+   "provider": "tencent",
+   "source_url": "https://web.ifzq.gtimg.cn/appstock/app/hkfqkline/get?param=hkHSTECH,day,,,1400,qfq",
+   "symbol_meta": null
+  },
+  {
+   "key": "DJIA",
+   "name": "Dow Jones",
+   "group": "C",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 1254,
+   "bar_count_weekly": 261,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 49520.78125,
+   "week_open": 50455.94140625,
+   "week_high": 50584.98828125,
+   "week_low": 49236.859375,
+   "week_volume": 1415300000.0,
+   "history_start": "2022-01-03",
+   "week_chg_pct": -2.0150066215685825,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 49815.52890625,
+    "wma5_slope": -202.63203124999563,
+    "wma5_pos": "價下",
+    "wma10": 50036.86377840909,
+    "wma10_slope": -203.66640624999854,
+    "wma10_pos": "價下",
+    "wma20": 50719.75145089286,
+    "wma20_slope": -194.74462425595266,
+    "wma20_pos": "價下",
+    "wma60": 50873.878765368856,
+    "wma60_slope": -18.956685450815712,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -353.31225659799384,
+    "dea": -33.16913558784382,
+    "hist": -320.14312101015,
+    "dif_prev": -283.23334656226507,
+    "dif_dir": "下降",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -422.7473542744628,
+     -330.09999122695876,
+     -320.14312101015
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 36.114394415569116,
+    "d": 35.70490989860137,
+    "k_dir": "下降",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 53710.609375,
+    "low": 47513.96875,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 1,
+    "bottom": 0,
+    "events": [
+     {
+      "type": "頂背離",
+      "from": "2026-10-23",
+      "to": "2026-11-13",
+      "price_from": 52215.16015625,
+      "price_to": 52347.55078125,
+      "dif_from": 583.3924824880523,
+      "dif_to": 413.4150506746664,
+      "confirmable_at": "2026-11-27"
+     }
+    ]
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 1415300000.0,
+    "avg7": null,
+    "shrink": null
+   },
+   "regime": "偏空",
+   "value": 49520.78125,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -8.357522278962293,
+    "week_close_high": 54036.9296875
+   },
+   "note": "本週續弱，週收仍在20／60週線下，修復尚未完成。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "USD",
+    "exchange": "DJI",
+    "instrument": "INDEX"
+   }
+  },
+  {
+   "key": "BRENT",
+   "name": "Brent 期貨（近月）",
+   "group": "C",
+   "kind": "commodity",
+   "dp": 2,
+   "bar_count_daily": 1257,
+   "bar_count_weekly": 261,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 90.33000183105469,
+   "week_open": 90.66000366210938,
+   "week_high": 91.94999694824219,
+   "week_low": 85.23999786376953,
+   "week_volume": 66305.0,
+   "history_start": "2022-01-03",
+   "week_chg_pct": -0.5176224723640321,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 89.73866678873698,
+    "wma5_slope": -0.06733245849609659,
+    "wma5_pos": "價上",
+    "wma10": 91.51109050403942,
+    "wma10_slope": -1.280908619273788,
+    "wma10_pos": "價下",
+    "wma20": 96.8653330485026,
+    "wma20_slope": -0.7870473952520456,
+    "wma20_pos": "價下",
+    "wma60": 93.7305081622848,
+    "wma60_slope": 0.0928251943953029,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "升"
+   },
+   "macd": {
+    "dif": -0.47333899920742795,
+    "dea": 1.6401698270504632,
+    "hist": -2.113508826257891,
+    "dif_prev": -0.11937055985693235,
+    "dif_dir": "下降",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -2.4542229181243185,
+     -2.2879175934718683,
+     -2.113508826257891
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 22.51311049224318,
+    "d": 25.467556077106263,
+    "k_dir": "上升",
+    "d_dir": "下降",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 118.0,
+    "low": 82.5999984741211,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 66305.0,
+    "avg7": null,
+    "shrink": null
+   },
+   "regime": "偏空",
+   "value": 90.33000183105469,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -23.214890938699597,
+    "week_close_high": 117.63999938964844
+   },
+   "note": "K值回升，但DIF續降；週收仍在20週線下，修復尚待確認。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "USD",
+    "exchange": "NY Mercantile",
+    "instrument": "FUTURE"
+   }
+  },
+  {
+   "key": "GOLD",
+   "name": "國際黃金期貨（近月）",
+   "group": "C",
+   "kind": "commodity",
+   "dp": 0,
+   "bar_count_daily": 1257,
+   "bar_count_weekly": 261,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 3596.699951171875,
+   "week_open": 3659.699951171875,
+   "week_high": 3659.89990234375,
+   "week_low": 3519.39990234375,
+   "week_volume": 396184.0,
+   "history_start": "2022-01-03",
+   "week_chg_pct": -1.3711026591023079,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 3658.31328125,
+    "wma5_slope": -33.8466796875,
+    "wma5_pos": "價下",
+    "wma10": 3692.425421697443,
+    "wma10_slope": -34.683638139204504,
+    "wma10_pos": "價下",
+    "wma20": 3862.62043922061,
+    "wma20_slope": -46.57000093005945,
+    "wma20_pos": "價下",
+    "wma60": 4219.5105299319075,
+    "wma60_slope": -25.452296255976762,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -198.35969412240593,
+    "dea": -162.34084728563425,
+    "hist": -36.01884683677167,
+    "dif_prev": -192.73495935850542,
+    "dif_dir": "下降",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -44.356814310986806,
+     -39.39882378206411,
+     -36.01884683677167
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 27.989397663476694,
+    "d": 27.268469836659442,
+    "k_dir": "下降",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 4242.2998046875,
+    "low": 3425.199951171875,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 396184.0,
+    "avg7": null,
+    "shrink": null
+   },
+   "regime": "偏空",
+   "value": 3596.699951171875,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -31.464013832170036,
+    "week_close_high": 5247.89990234375
+   },
+   "note": "本週續弱，週收仍在20／60週線下，修復尚未完成。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "USD",
+    "exchange": "COMEX",
+    "instrument": "FUTURE"
+   }
+  },
+  {
+   "key": "DXY",
+   "name": "美元指數 DXY",
+   "group": "C",
+   "kind": "fx",
+   "dp": 1,
+   "bar_count_daily": 1256,
+   "bar_count_weekly": 261,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 107.44000244140625,
+   "week_open": 106.1500015258789,
+   "week_high": 107.51000213623047,
+   "week_low": 106.05999755859375,
+   "week_volume": 0.0,
+   "history_start": "2022-01-03",
+   "week_chg_pct": 1.3011549260597555,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 106.4153340657552,
+    "wma5_slope": 0.695333862304679,
+    "wma5_pos": "價上",
+    "wma10": 105.4405463478782,
+    "wma10_slope": 0.6258185646750718,
+    "wma10_pos": "價上",
+    "wma20": 103.90600048246837,
+    "wma20_slope": 0.5009525844028957,
+    "wma20_pos": "價上",
+    "wma60": 101.3576067606608,
+    "wma60_slope": 0.23790172722820557,
+    "wma60_pos": "價上",
+    "wma20_trend": "升",
+    "wma60_trend": "升"
+   },
+   "macd": {
+    "dif": 1.7085870832248418,
+    "dea": 1.2335864252211526,
+    "hist": 0.4750006580036892,
+    "dif_prev": 1.5458977796116216,
+    "dif_dir": "上升",
+    "zero": "零軸上",
+    "cross": "本週無新交叉",
+    "hist_dir": "方向混合",
+    "hist_tail": [
+     0.44919998963992924,
+     0.4310615188913913,
+     0.4750006580036892
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 93.4940265661874,
+    "d": 90.52590340328123,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "高檔（K>80）"
+   },
+   "range13": {
+    "high": 107.51000213623047,
+    "low": 101.0999984741211,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": false
+   },
+   "regime": "偏多",
+   "value": 107.44000244140625,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": 0.0,
+    "week_close_high": 107.44000244140625
+   },
+   "note": "週收在20週線上，DIF同步上升，短线結構偏多。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "USD",
+    "exchange": "ICE Futures",
+    "instrument": "INDEX"
+   }
+  },
+  {
+   "key": "USDJPY",
+   "name": "美元／日圓",
+   "group": "C",
+   "kind": "fx",
+   "dp": 1,
+   "bar_count_daily": 1298,
+   "bar_count_weekly": 261,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 162.427001953125,
+   "week_open": 161.91400146484375,
+   "week_high": 162.9029998779297,
+   "week_low": 161.88299560546875,
+   "week_volume": 0.0,
+   "history_start": "2022-01-03",
+   "week_chg_pct": 0.38192943155686,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 161.8609354654948,
+    "wma5_slope": 0.4702667236328182,
+    "wma5_pos": "價上",
+    "wma10": 161.0310380415483,
+    "wma10_slope": 0.5056546297940372,
+    "wma10_pos": "價上",
+    "wma20": 159.65250592912946,
+    "wma20_slope": 0.3617095947265625,
+    "wma20_pos": "價上",
+    "wma60": 159.05368036989307,
+    "wma60_slope": 0.13800882641737644,
+    "wma60_pos": "價上",
+    "wma20_trend": "升",
+    "wma60_trend": "升"
+   },
+   "macd": {
+    "dif": 0.9101379518781414,
+    "dea": 0.45697082633564656,
+    "hist": 0.45316712554249483,
+    "dif_prev": 0.7692144704093948,
+    "dif_dir": "上升",
+    "zero": "零軸上",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     0.4037843515180121,
+     0.425535425459372,
+     0.45316712554249483
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 90.1604986041849,
+    "d": 86.46389555795452,
+    "k_dir": "上升",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "高檔（K>80）"
+   },
+   "range13": {
+    "high": 162.9029998779297,
+    "low": 156.0959930419922,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": false
+   },
+   "regime": "偏多",
+   "value": 162.427001953125,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -0.723661937941189,
+    "week_close_high": 163.61099243164062
+   },
+   "note": "週收在20週線上，DIF同步上升，短线結構偏多。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/JPY%3DX?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "JPY",
+    "exchange": "CCY",
+    "instrument": "CURRENCY"
+   }
+  },
+  {
+   "key": "US2Y",
+   "name": "美債2年殖利率",
+   "group": "C",
+   "status": "FETCH_FAILED"
+  },
+  {
+   "key": "US10Y",
+   "name": "美債10年殖利率",
+   "group": "C",
+   "status": "FETCH_FAILED"
+  }
+ ],
+ "extra": [
+  {
+   "key": "TSM",
+   "name": "台積電 ADR",
+   "group": "TW",
+   "kind": "equity",
+   "dp": 1,
+   "bar_count_daily": 1254,
+   "bar_count_weekly": 261,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 339.0899963378906,
+   "week_open": 345.0,
+   "week_high": 349.739990234375,
+   "week_low": 336.6700134277344,
+   "week_volume": 31022400.0,
+   "history_start": "2022-01-03",
+   "week_chg_pct": -2.5911319391089593,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 344.89466145833336,
+    "wma5_slope": -3.3626668294270416,
+    "wma5_pos": "價下",
+    "wma10": 349.57017877752133,
+    "wma10_slope": -4.954728005149093,
+    "wma10_pos": "價下",
+    "wma20": 376.4356172107515,
+    "wma20_slope": -5.859809802827385,
+    "wma20_pos": "價下",
+    "wma60": 392.2449284120987,
+    "wma60_slope": -1.1886121405929657,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": -16.453429594391423,
+    "dea": -7.216093756452317,
+    "hist": -9.237335837939106,
+    "dif_prev": -14.983450031035545,
+    "dif_dir": "下降",
+    "zero": "零軸下",
+    "cross": "本週無新交叉",
+    "hist_dir": "↑連續3週遞增",
+    "hist_tail": [
+     -11.420092121751377,
+     -10.076690234068005,
+     -9.237335837939106
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 22.424411549121707,
+    "d": 22.36459413296957,
+    "k_dir": "下降",
+    "d_dir": "上升",
+    "cross": "本週無新交叉",
+    "zone": "中間區"
+   },
+   "range13": {
+    "high": 487.4700012207031,
+    "low": 317.29998779296875,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 0,
+    "bottom": 0,
+    "events": []
+   },
+   "price_volume": {
+    "available": true,
+    "week_volume": 31022400.0,
+    "avg7": null,
+    "shrink": null
+   },
+   "regime": "偏空",
+   "value": 339.0899963378906,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -28.277423492235208,
+    "week_close_high": 472.7799987792969
+   },
+   "note": "本週續弱，週收仍在20／60週線下，修復尚未完成。",
+   "provider": "yahoo",
+   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&events=splits&range=5y",
+   "symbol_meta": {
+    "currency": "USD",
+    "exchange": "NYSE",
+    "instrument": "EQUITY"
+   }
+  },
+  {
+   "key": "VIX",
+   "name": "VIX",
+   "group": "MACRO",
+   "kind": "index",
+   "dp": 0,
+   "bar_count_daily": 9349,
+   "bar_count_weekly": 1931,
+   "as_of": "2026-12-31",
+   "week": "2026-W53",
+   "week_start": "2026-12-28",
+   "week_days": 4,
+   "close": 17.69,
+   "week_open": 17.14,
+   "week_high": 19.47,
+   "week_low": 15.34,
+   "week_volume": null,
+   "history_start": "1990-01-02",
+   "week_chg_pct": 19.365721997300955,
+   "quality": "VERIFIED",
+   "partial_week": false,
+   "wma": {
+    "wma5": 17.871333333333332,
+    "wma5_slope": -0.8293333333333344,
+    "wma5_pos": "價下",
+    "wma10": 20.602363636363638,
+    "wma10_slope": -0.7943636363636344,
+    "wma10_pos": "價下",
+    "wma20": 20.17114285714286,
+    "wma20_slope": -0.09899999999999665,
+    "wma20_pos": "價下",
+    "wma60": 18.805,
+    "wma60_slope": -0.032311475409834145,
+    "wma60_pos": "價下",
+    "wma20_trend": "降",
+    "wma60_trend": "降"
+   },
+   "macd": {
+    "dif": 0.5266429514383582,
+    "dea": 0.9586978089030893,
+    "hist": -0.43205485746473116,
+    "dif_prev": 0.7848721061744897,
+    "dif_dir": "下降",
+    "zero": "零軸上",
+    "cross": "本週無新交叉",
+    "hist_dir": "↓連續3週遞減",
+    "hist_tail": [
+     0.25809689185946505,
+     -0.28183941709478244,
+     -0.43205485746473116
+    ],
+    "warmup": 60
+   },
+   "kd": {
+    "available": true,
+    "k": 17.405257986947348,
+    "d": 28.739356130325284,
+    "k_dir": "下降",
+    "d_dir": "下降",
+    "cross": "本週無新交叉",
+    "zone": "低檔（K<20）"
+   },
+   "range13": {
+    "high": 40.03,
+    "low": 14.69,
+    "weeks": 13
+   },
+   "divergence": {
+    "available": true,
+    "top": 1,
+    "bottom": 0,
+    "events": [
+     {
+      "type": "頂背離",
+      "from": "2026-08-21",
+      "to": "2026-09-11",
+      "price_from": 15.13,
+      "price_to": 15.84,
+      "dif_from": -1.0735207882799678,
+      "dif_to": -1.1266544503973641,
+      "confirmable_at": "2026-09-25"
+     }
+    ]
+   },
+   "price_volume": {
+    "available": false
+   },
+   "regime": "偏空",
+   "value": 17.69,
+   "value_unit": "",
+   "week_chg_bp": null,
+   "drawdown_52w": {
+    "pct": -50.71050431875174,
+    "week_close_high": 35.89
+   },
+   "note": "本週續弱，週收仍在20／60週線下，修復尚未完成。",
+   "provider": "cboe",
+   "source_url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+   "symbol_meta": null
+  }
+ ],
+ "monthly": [
+  {
+   "key": "TAIEX",
+   "months_total": 354,
+   "completed_months": 354,
+   "last_completed_month": "2026-11",
+   "last_completed_close": 38835.26953125,
+   "dif": 5740.548519113188,
+   "hist": 177.34354947435259,
+   "dif_prev": 6304.704166884563,
+   "hist_prev": 785.8350846143157,
+   "current_month": null,
+   "current_dif": null,
+   "current_hist": null,
+   "current_close": null,
+   "history_start": "1997-06",
+   "provider": "yahoo",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?interval=1mo&events=splits&period1=631152000&period2=1798761600",
+   "dp": 0,
+   "dif_bp": 1478.179136749361,
+   "dif_dir": "下降",
+   "zero": "零軸上",
+   "latest_close": 38835.26953125,
+   "latest_close_date": "2026-12-31",
+   "name": "台灣加權"
+  },
+  {
+   "key": "DJIA",
+   "months_total": 420,
+   "completed_months": 419,
+   "last_completed_month": "2026-11",
+   "last_completed_close": 50823.73046875,
+   "dif": 2927.7371634000447,
+   "hist": -64.66863272283035,
+   "dif_prev": 3093.9354690952678,
+   "hist_prev": 85.3625147916855,
+   "current_month": "2026-12",
+   "current_dif": 2660.2213205374137,
+   "current_hist": -265.74758046836905,
+   "current_close": 49520.78125,
+   "history_start": "1992-01",
+   "provider": "yahoo",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=1mo&events=splits&period1=631152000&period2=1798761600",
+   "dp": 0,
+   "dif_bp": 576.0571167046116,
+   "dif_dir": "下降",
+   "zero": "零軸上",
+   "latest_close": 49520.78125,
+   "latest_close_date": "2026-12-31",
+   "name": "Dow Jones"
+  },
+  {
+   "key": "IXIC",
+   "months_total": 444,
+   "completed_months": 443,
+   "last_completed_month": "2026-11",
+   "last_completed_close": 24479.2109375,
+   "dif": 2127.3171783147554,
+   "hist": -96.71632992339755,
+   "dif_prev": 2315.3535948325552,
+   "hist_prev": 67.14100411355321,
+   "current_month": "2026-12",
+   "current_dif": 1956.865650164742,
+   "current_hist": -213.734286458729,
+   "current_close": 24493.16796875,
+   "history_start": "1990-01",
+   "provider": "yahoo",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1mo&events=splits&period1=631152000&period2=1798761600",
+   "dp": 0,
+   "dif_bp": 869.0301267251604,
+   "dif_dir": "下降",
+   "zero": "零軸上",
+   "latest_close": 24493.169921875,
+   "latest_close_date": "2026-12-31",
+   "name": "Nasdaq 綜合"
+  },
+  {
+   "key": "SOX",
+   "months_total": 392,
+   "completed_months": 391,
+   "last_completed_month": "2026-11",
+   "last_completed_close": 9438.7099609375,
+   "dif": 1715.967259239167,
+   "hist": 73.2330025823344,
+   "dif_prev": 1925.3033209413134,
+   "hist_prev": 300.8773149300646,
+   "current_month": "2026-12",
+   "current_dif": 1524.5217328715116,
+   "current_hist": -94.57001902825687,
+   "current_close": 9339.9208984375,
+   "history_start": "1994-05",
+   "provider": "yahoo",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1mo&events=splits&period1=631152000&period2=1798761600",
+   "dp": 0,
+   "dif_bp": 1818.0103704221976,
+   "dif_dir": "下降",
+   "zero": "零軸上",
+   "latest_close": 9339.919921875,
+   "latest_close_date": "2026-12-31",
+   "name": "費城半導體 SOX"
+  },
+  {
+   "key": "KOSPI",
+   "months_total": 361,
+   "completed_months": 361,
+   "last_completed_month": "2026-11",
+   "last_completed_close": 5177.7998046875,
+   "dif": 802.4736800509027,
+   "hist": -136.89252178155903,
+   "dif_prev": 930.9204573801817,
+   "hist_prev": -42.66887489766975,
+   "current_month": null,
+   "current_dif": null,
+   "current_hist": null,
+   "current_close": null,
+   "history_start": "1996-11",
+   "provider": "yahoo",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?interval=1mo&events=splits&period1=631152000&period2=1798761600",
+   "dp": 0,
+   "dif_bp": 1549.8352781511896,
+   "dif_dir": "下降",
+   "zero": "零軸上",
+   "latest_close": 5177.7998046875,
+   "latest_close_date": "2026-12-30",
+   "name": "韓國 KOSPI"
+  },
+  {
+   "key": "N225",
+   "months_total": 444,
+   "completed_months": 444,
+   "last_completed_month": "2026-11",
+   "last_completed_close": 61060.4609375,
+   "dif": 6602.904668310024,
+   "hist": -108.19909220697537,
+   "dif_prev": 7040.895335370777,
+   "hist_prev": 302.7418018020344,
+   "current_month": null,
+   "current_dif": null,
+   "current_hist": null,
+   "current_close": null,
+   "history_start": "1989-12",
+   "provider": "yahoo",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?interval=1mo&events=splits&period1=631152000&period2=1798761600",
+   "dp": 0,
+   "dif_bp": 1081.3715728527823,
+   "dif_dir": "下降",
+   "zero": "零軸上",
+   "latest_close": 61060.4609375,
+   "latest_close_date": "2026-12-30",
+   "name": "日經225"
+  }
+ ],
+ "core": [
+  {
+   "key": "TAIEX",
+   "name": "台灣加權",
+   "close": 38835.26953125,
+   "as_of": "2026-12-31",
+   "week_chg_pct": 2.090561492342813,
+   "wma20": 41489.50894717262,
+   "wma20_trend": "降",
+   "wma20_pos": "價下",
+   "wma60": 41645.3829331028,
+   "wma60_trend": "升",
+   "wma60_pos": "價下",
+   "dif": -1072.0974153378047,
+   "dif_dir": "下降",
+   "zero": "零軸下",
+   "hist": -1029.276780743154,
+   "k": 29.9538449793808,
+   "k_dir": "上升",
+   "range13": {
+    "high": 49968.921875,
+    "low": 34847.87890625,
+    "weeks": 13
+   },
+   "drawdown_52w": {
+    "pct": -21.24810513360763,
+    "week_close_high": 49313.44140625
+   },
+   "dp": 0
+  },
+  {
+   "key": "DJIA",
+   "name": "Dow Jones",
+   "close": 49520.78125,
+   "as_of": "2026-12-31",
+   "week_chg_pct": -2.0150066215685825,
+   "wma20": 50719.75145089286,
+   "wma20_trend": "降",
+   "wma20_pos": "價下",
+   "wma60": 50873.878765368856,
+   "wma60_trend": "降",
+   "wma60_pos": "價下",
+   "dif": -353.31225659799384,
+   "dif_dir": "下降",
+   "zero": "零軸下",
+   "hist": -320.14312101015,
+   "k": 36.114394415569116,
+   "k_dir": "下降",
+   "range13": {
+    "high": 53710.609375,
+    "low": 47513.96875,
+    "weeks": 13
+   },
+   "drawdown_52w": {
+    "pct": -8.357522278962293,
+    "week_close_high": 54036.9296875
+   },
+   "dp": 0
+  },
+  {
+   "key": "IXIC",
+   "name": "Nasdaq 綜合",
+   "close": 24493.169921875,
+   "as_of": "2026-12-31",
+   "week_chg_pct": -2.7552956884249524,
+   "wma20": 24987.881742931546,
+   "wma20_trend": "降",
+   "wma20_pos": "價下",
+   "wma60": 25154.935566086064,
+   "wma60_trend": "降",
+   "wma60_pos": "價下",
+   "dif": -272.0211031502622,
+   "dif_dir": "下降",
+   "zero": "零軸下",
+   "hist": -165.58200602181967,
+   "k": 48.688695317924655,
+   "k_dir": "上升",
+   "range13": {
+    "high": 27722.75,
+    "low": 22513.009765625,
+    "weeks": 13
+   },
+   "drawdown_52w": {
+    "pct": -10.498363520367837,
+    "week_close_high": 27366.169921875
+   },
+   "dp": 0
+  },
+  {
+   "key": "SOX",
+   "name": "費城半導體 SOX",
+   "close": 9339.919921875,
+   "as_of": "2026-12-31",
+   "week_chg_pct": -4.139584616272806,
+   "wma20": 10152.976781063988,
+   "wma20_trend": "降",
+   "wma20_pos": "價下",
+   "wma60": 10706.106427969176,
+   "wma60_trend": "降",
+   "wma60_pos": "價下",
+   "dif": -469.5145968572797,
+   "dif_dir": "下降",
+   "zero": "零軸下",
+   "hist": -205.93223831886883,
+   "k": 39.26237557089182,
+   "k_dir": "上升",
+   "range13": {
+    "high": 13349.9599609375,
+    "low": 8129.240234375,
+    "weeks": 13
+   },
+   "drawdown_52w": {
+    "pct": -34.87614686739049,
+    "week_close_high": 14341.7802734375
+   },
+   "dp": 0
+  },
+  {
+   "key": "KOSPI",
+   "name": "韓國 KOSPI",
+   "close": 5177.7998046875,
+   "as_of": "2026-12-30",
+   "week_chg_pct": -1.308134651454318,
+   "wma20": 5495.470063709077,
+   "wma20_trend": "降",
+   "wma20_pos": "價下",
+   "wma60": 6230.531110719775,
+   "wma60_trend": "降",
+   "wma60_pos": "價下",
+   "dif": -417.3142583552644,
+   "dif_dir": "上升",
+   "zero": "零軸下",
+   "hist": -79.14352225645627,
+   "k": 36.04896231843858,
+   "k_dir": "上升",
+   "range13": {
+    "high": 7044.669921875,
+    "low": 4586.7998046875,
+    "weeks": 13
+   },
+   "drawdown_52w": {
+    "pct": -42.802036920807815,
+    "week_close_high": 9052.419921875
+   },
+   "dp": 0
+  },
+  {
+   "key": "N225",
+   "name": "日經225",
+   "close": 61060.4609375,
+   "as_of": "2026-12-30",
+   "week_chg_pct": 1.3535087497479337,
+   "wma20": 61246.56904761905,
+   "wma20_trend": "降",
+   "wma20_pos": "價下",
+   "wma60": 62207.18985869194,
+   "wma60_trend": "升",
+   "wma60_pos": "價下",
+   "dif": -898.0524669807783,
+   "dif_dir": "上升",
+   "zero": "零軸下",
+   "hist": -494.2856789611668,
+   "k": 43.01068182152749,
+   "k_dir": "上升",
+   "range13": {
+    "high": 70798.6171875,
+    "low": 56436.6484375,
+    "weeks": 13
+   },
+   "drawdown_52w": {
+    "pct": -14.301182630541554,
+    "week_close_high": 71250.0625
+   },
+   "dp": 0
+  }
+ ],
+ "bear20": [
+  "台灣加權",
+  "費城半導體 SOX",
+  "韓國 KOSPI"
+ ],
+ "correlations": {
+  "keys": [
+   "TAIEX",
+   "SOX",
+   "KOSPI",
+   "N225",
+   "IXIC",
+   "DJIA",
+   "HSI",
+   "SHCOMP",
+   "DXY",
+   "USDJPY",
+   "GOLD",
+   "BRENT"
+  ],
+  "names": [
+   "台灣加權",
+   "費城半導體 SOX",
+   "韓國 KOSPI",
+   "日經225",
+   "Nasdaq 綜合",
+   "Dow Jones",
+   "恒生指數",
+   "上證綜合",
+   "美元指數 DXY",
+   "美元／日圓",
+   "國際黃金期貨（近月）",
+   "Brent 期貨（近月）"
+  ],
+  "matrix": [
+   [
+    1.0,
+    0.7982295957875766,
+    0.6274828540790136,
+    0.891481968332739,
+    0.7835625750990485,
+    0.7375222829341871,
+    -0.09693337304832211,
+    0.4082475460893623,
+    0.22021949346617992,
+    0.19421216752067536,
+    0.275990877422185,
+    0.2177308563215941
+   ],
+   [
+    0.7982295957875766,
+    1.0,
+    0.5753223238097873,
+    0.8311624368728313,
+    0.8689917407895474,
+    0.596014879931105,
+    -0.15461120184247562,
+    0.4605459436569899,
+    0.26457418260450616,
+    0.13791870048649088,
+    0.23486515854011727,
+    0.09345776475364255
+   ],
+   [
+    0.6274828540790136,
+    0.5753223238097873,
+    1.0,
+    0.7368509855402544,
+    0.42305629874225686,
+    0.20495469409336775,
+    -0.31461738089111774,
+    0.2091579436656204,
+    0.19291825637723495,
+    0.15692975965121345,
+    0.010805949962324212,
+    0.11292605344375009
+   ],
+   [
+    0.891481968332739,
+    0.8311624368728313,
+    0.7368509855402544,
+    1.0,
+    0.7285415674181882,
+    0.5230066879599489,
+    -0.2315781970476374,
+    0.39143753544440835,
+    0.3657652843575625,
+    0.2958493245831935,
+    0.09297068860632864,
+    0.05369034579255268
+   ],
+   [
+    0.7835625750990485,
+    0.8689917407895474,
+    0.42305629874225686,
+    0.7285415674181882,
+    1.0,
+    0.8310040665168281,
+    0.11208219684607924,
+    0.47089715267758314,
+    0.0155677774593974,
+    -0.013159134286040545,
+    0.41266277783328426,
+    0.018066487139843337
+   ],
+   [
+    0.7375222829341871,
+    0.596014879931105,
+    0.20495469409336775,
+    0.5230066879599489,
+    0.8310040665168281,
+    1.0,
+    0.2721178237562987,
+    0.36262080737594227,
+    -0.17201827360589364,
+    -0.06276952973824425,
+    0.5062533464436669,
+    0.0753590958258507
+   ],
+   [
+    -0.09693337304832211,
+    -0.15461120184247562,
+    -0.31461738089111774,
+    -0.2315781970476374,
+    0.11208219684607924,
+    0.2721178237562987,
+    1.0,
+    0.09688917416328871,
+    -0.399280113653261,
+    -0.1680865387075075,
+    0.5794083462882162,
+    -0.07044045828076778
+   ],
+   [
+    0.4082475460893623,
+    0.4605459436569899,
+    0.2091579436656204,
+    0.39143753544440835,
+    0.47089715267758314,
+    0.36262080737594227,
+    0.09688917416328871,
+    1.0,
+    0.2341557472582927,
+    0.01972543922769254,
+    0.5442890450851214,
+    -0.5104212612803422
+   ],
+   [
+    0.22021949346617992,
+    0.26457418260450616,
+    0.19291825637723495,
+    0.3657652843575625,
+    0.0155677774593974,
+    -0.17201827360589364,
+    -0.399280113653261,
+    0.2341557472582927,
+    1.0,
+    0.732946449018921,
+    -0.2685587410607156,
+    -0.19663840830083745
+   ],
+   [
+    0.19421216752067536,
+    0.13791870048649088,
+    0.15692975965121345,
+    0.2958493245831935,
+    -0.013159134286040545,
+    -0.06276952973824425,
+    -0.1680865387075075,
+    0.01972543922769254,
+    0.732946449018921,
+    1.0,
+    -0.021364801443227093,
+    -0.06224489804283848
+   ],
+   [
+    0.275990877422185,
+    0.23486515854011727,
+    0.010805949962324212,
+    0.09297068860632864,
+    0.41266277783328426,
+    0.5062533464436669,
+    0.5794083462882162,
+    0.5442890450851214,
+    -0.2685587410607156,
+    -0.021364801443227093,
+    1.0,
+    -0.1557489866254545
+   ],
+   [
+    0.2177308563215941,
+    0.09345776475364255,
+    0.11292605344375009,
+    0.05369034579255268,
+    0.018066487139843337,
+    0.0753590958258507,
+    -0.07044045828076778,
+    -0.5104212612803422,
+    -0.19663840830083745,
+    -0.06224489804283848,
+    -0.1557489866254545,
+    1.0
+   ]
+  ],
+  "weeks": 26
+ },
+ "liquidity": [
+  {
+   "key": "VIX",
+   "name": "VIX",
+   "value": 17.69,
+   "unit": "點",
+   "as_of": "2026-12-31",
+   "prev": 15.68,
+   "delta": 2.0100000000000016,
+   "note": "",
+   "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+   "provider": "cboe"
+  },
+  {
+   "key": "BAMLH0A0HYM2",
+   "name": "美國高收益債OAS",
+   "value": null,
+   "unit": "bp",
+   "as_of": null,
+   "prev": null,
+   "delta": null,
+   "note": "FRED 端點本期不可用",
+   "url": "",
+   "provider": "-"
+  },
+  {
+   "key": "STLFSI4",
+   "name": "St. Louis金融壓力指數",
+   "value": null,
+   "unit": "百分之一指數單位",
+   "as_of": null,
+   "prev": null,
+   "delta": null,
+   "note": "FRED 端點本期不可用（已跳過重試）",
+   "url": "",
+   "provider": "-"
+  },
+  {
+   "key": "NFCI",
+   "name": "Chicago金融情勢指數",
+   "value": null,
+   "unit": "百分之一指數單位",
+   "as_of": null,
+   "prev": null,
+   "delta": null,
+   "note": "FRED 端點本期不可用（已跳過重試）",
+   "url": "",
+   "provider": "-"
+  },
+  {
+   "key": "IORB",
+   "name": "準備金利率IORB",
+   "value": null,
+   "unit": "bp",
+   "as_of": null,
+   "prev": null,
+   "delta": null,
+   "note": "FRED 端點本期不可用（已跳過重試）",
+   "url": "",
+   "provider": "-"
+  },
+  {
+   "key": "SOFR",
+   "name": "SOFR",
+   "value": 420.0,
+   "unit": "bp",
+   "as_of": "2026-12-30",
+   "prev": 417.0,
+   "delta": 3.000000000000025,
+   "note": "",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/30.json",
+   "provider": "nyfed"
+  },
+  {
+   "key": "T10Y2Y",
+   "name": "10年－2年曲線",
+   "value": null,
+   "unit": "bp",
+   "as_of": null,
+   "prev": null,
+   "delta": null,
+   "note": "取得失敗：FetchError",
+   "url": "",
+   "provider": "-"
+  }
+ ],
+ "taiwan": {
+  "available": true,
+  "as_of": "2026-12-31",
+  "warnings": [
+   "台指期夜盤取得失敗：FetchError"
+  ],
+  "sector_source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&type=ALL&response=json",
+  "sector_prev_date": "2026-12-24",
+  "sectors": [
+   {
+    "name": "資訊服務類指數",
+    "close": 330.68,
+    "chg_pct": 11.682258772670483
+   },
+   {
+    "name": "數位雲端類指數",
+    "close": 47.18,
+    "chg_pct": 9.823091247672245
+   },
+   {
+    "name": "特選世代行動通訊指數",
+    "close": 19789.84,
+    "chg_pct": 6.904960235787039
+   },
+   {
+    "name": "通信網路類指數",
+    "close": 246.22,
+    "chg_pct": 6.833861240074635
+   },
+   {
+    "name": "特選上櫃ESG永續高股息指數",
+    "close": 10117.6,
+    "chg_pct": 6.551299981464953
+   },
+   {
+    "name": "特選上櫃ESG龍頭指數",
+    "close": 10204.08,
+    "chg_pct": 6.341572204673618
+   },
+   {
+    "name": "存股雙十等權重指數",
+    "close": 17575.46,
+    "chg_pct": 6.262008955400744
+   },
+   {
+    "name": "特選臺灣IC設計產業代表指數",
+    "close": 9136.69,
+    "chg_pct": 6.238481332345769
+   },
+   {
+    "name": "電子零組件類指數",
+    "close": 588.08,
+    "chg_pct": 6.161205885007681
+   },
+   {
+    "name": "光電類指數",
+    "close": 54.39,
+    "chg_pct": 5.837711617046115
+   },
+   {
+    "name": "特選臺灣IC設計指數",
+    "close": 7115.28,
+    "chg_pct": 5.141769563135767
+   },
+   {
+    "name": "電子類兩倍槓桿指數",
+    "close": 235205.11,
+    "chg_pct": 4.868625250790859
+   },
+   {
+    "name": "臺灣上櫃永續指數",
+    "close": 9637.8,
+    "chg_pct": 4.727049869713262
+   },
+   {
+    "name": "臺灣智慧移動與電動車指數",
+    "close": 12675.76,
+    "chg_pct": 4.698642922630891
+   },
+   {
+    "name": "臺灣發達指數",
+    "close": 15000.66,
+    "chg_pct": 4.682522346990536
+   },
+   {
+    "name": "航運類指數",
+    "close": 218.63,
+    "chg_pct": 4.672762962608323
+   },
+   {
+    "name": "特選臺灣動能領航50指數",
+    "close": 3664.13,
+    "chg_pct": 4.590814375017849
+   },
+   {
+    "name": "電器電纜類指數",
+    "close": 89.67,
+    "chg_pct": 4.547044421126278
+   },
+   {
+    "name": "上櫃ESG 30指數",
+    "close": 10009.58,
+    "chg_pct": 4.503114344358994
+   },
+   {
+    "name": "特選臺灣IC設計動能指數",
+    "close": 10552.47,
+    "chg_pct": 4.453322273441307
+   },
+   {
+    "name": "藍籌30指數",
+    "close": 22429.26,
+    "chg_pct": 4.336358396748952
+   },
+   {
+    "name": "特選臺灣綠能指數",
+    "close": 7174.77,
+    "chg_pct": 4.201752678833381
+   },
+   {
+    "name": "臺指日報酬兩倍指數",
+    "close": 149749.91,
+    "chg_pct": 4.155866792251928
+   },
+   {
+    "name": "特選臺灣璞玉精選收益指數",
+    "close": 3752.35,
+    "chg_pct": 3.9020554184907352
+   },
+   {
+    "name": "臺灣中小型公司治理指數",
+    "close": 18246.44,
+    "chg_pct": 3.8747430377534364
+   },
+   {
+    "name": "特選台股領航指數",
+    "close": 21740.11,
+    "chg_pct": 3.7923152062133925
+   },
+   {
+    "name": "臺灣創新科技50指數",
+    "close": 16923.15,
+    "chg_pct": 3.687385579107594
+   },
+   {
+    "name": "臺灣晶圓製造指數",
+    "close": 12520.55,
+    "chg_pct": 3.6495969681341167
+   },
+   {
+    "name": "特選臺灣動能優息指數",
+    "close": 6909.06,
+    "chg_pct": 3.508687822665957
+   },
+   {
+    "name": "電機機械類指數",
+    "close": 477.58,
+    "chg_pct": 3.5044754123230826
+   },
+   {
+    "name": "臺灣科技龍頭通訊指數",
+    "close": 20085.96,
+    "chg_pct": 3.463025519144769
+   },
+   {
+    "name": "臺灣電子成長高息等權重指數",
+    "close": 8340.53,
+    "chg_pct": 3.36151428628082
+   },
+   {
+    "name": "特選臺灣智能車供應鏈聯盟指數",
+    "close": 14103.06,
+    "chg_pct": 3.3499365744950937
+   },
+   {
+    "name": "臺灣全市場半導體指數",
+    "close": 16155.85,
+    "chg_pct": 3.327144477069366
+   },
+   {
+    "name": "臺灣半導體收益指數",
+    "close": 13197.02,
+    "chg_pct": 3.258461868289131
+   },
+   {
+    "name": "特選臺灣電動車代表指數",
+    "close": 16541.46,
+    "chg_pct": 3.2249005908386197
+   },
+   {
+    "name": "玻璃陶瓷類指數",
+    "close": 120.93,
+    "chg_pct": 3.200204813108032
+   },
+   {
+    "name": "特選臺灣市值領航50指數",
+    "close": 5281.04,
+    "chg_pct": 3.073040582872544
+   },
+   {
+    "name": "油電燃氣類指數",
+    "close": 106.89,
+    "chg_pct": 3.0364372469635637
+   },
+   {
+    "name": "特選ESG高股息指數",
+    "close": 11827.99,
+    "chg_pct": 3.0282204185590356
+   },
+   {
+    "name": "特選臺灣中小型精選動能100指數",
+    "close": 5577.26,
+    "chg_pct": 3.0252203292146174
+   },
+   {
+    "name": "特選大蘋果指數",
+    "close": 21408.89,
+    "chg_pct": 2.9984147717295295
+   },
+   {
+    "name": "中小型A級動能50指數",
+    "close": 24120.83,
+    "chg_pct": 2.8986385169796236
+   },
+   {
+    "name": "臺灣市值動能50指數",
+    "close": 9298.48,
+    "chg_pct": 2.8801184310540684
+   },
+   {
+    "name": "臺灣全市場半導體精選30指數",
+    "close": 12972.25,
+    "chg_pct": 2.8414843073039764
+   },
+   {
+    "name": "微波高息精選20指數",
+    "close": 11371.52,
+    "chg_pct": 2.7858751133250426
+   },
+   {
+    "name": "漲升股利150指數",
+    "close": 18705.37,
+    "chg_pct": 2.725169887210477
+   },
+   {
+    "name": "工業菁英30指數",
+    "close": 20137.86,
+    "chg_pct": 2.663781171378554
+   },
+   {
+    "name": "臺灣ESG低碳50指數",
+    "close": 14089.14,
+    "chg_pct": 2.591746576364895
+   },
+   {
+    "name": "特選臺灣ESG低碳高息40指數",
+    "close": 10882.67,
+    "chg_pct": 2.5770883171870596
+   },
+   {
+    "name": "特選臺灣智慧50指數",
+    "close": 8702.9,
+    "chg_pct": 2.5577873754544234
+   },
+   {
+    "name": "特選臺灣AI優息動能指數",
+    "close": 6691.79,
+    "chg_pct": 2.548467624653483
+   },
+   {
+    "name": "臺灣50權重上限30%指數",
+    "close": 29515.11,
+    "chg_pct": 2.5423031023143583
+   },
+   {
+    "name": "機電類指數",
+    "close": 13337.32,
+    "chg_pct": 2.4621989087964646
+   },
+   {
+    "name": "臺灣全市場指數",
+    "close": 13161.31,
+    "chg_pct": 2.459244196954402
+   },
+   {
+    "name": "特選Smart多因子指數",
+    "close": 15554.14,
+    "chg_pct": 2.459155697781812
+   },
+   {
+    "name": "電子工業類指數",
+    "close": 2421.73,
+    "chg_pct": 2.4411807006708974
+   },
+   {
+    "name": "臺灣永續指數",
+    "close": 21324.06,
+    "chg_pct": 2.4300898830636353
+   },
+   {
+    "name": "臺灣友善環境指數",
+    "close": 11361.99,
+    "chg_pct": 2.3387883444285995
+   },
+   {
+    "name": "未含金融指數",
+    "close": 34613.11,
+    "chg_pct": 2.315262315599287
+   },
+   {
+    "name": "特選臺灣綠能及電動車指數",
+    "close": 9775.56,
+    "chg_pct": 2.2822010915056534
+   },
+   {
+    "name": "特選小資高價30指數",
+    "close": 16531.65,
+    "chg_pct": 2.218343300636638
+   },
+   {
+    "name": "寶島股價指數",
+    "close": 42765.5,
+    "chg_pct": 2.2162489549039543
+   },
+   {
+    "name": "臺灣企業社會責任中小型指數",
+    "close": 14530.31,
+    "chg_pct": 2.211750372294663
+   },
+   {
+    "name": "臺灣護城河概念優選50指數",
+    "close": 8933.0,
+    "chg_pct": 2.1825169865708816
+   },
+   {
+    "name": "臺灣創新板指數",
+    "close": 13736.34,
+    "chg_pct": 2.1596837709496164
+   },
+   {
+    "name": "臺灣中型100指數",
+    "close": 30038.25,
+    "chg_pct": 2.1274273676652022
+   },
+   {
+    "name": "特選臺灣大型股25指數",
+    "close": 9801.38,
+    "chg_pct": 2.0937734691475196
+   },
+   {
+    "name": "發行量加權股價指數",
+    "close": 38835.27,
+    "chg_pct": 2.090561466581775
+   },
+   {
+    "name": "特選臺灣TOP 50指數",
+    "close": 7792.94,
+    "chg_pct": 2.0857458748814395
+   },
+   {
+    "name": "特選臺灣動能趨勢指數",
+    "close": 13041.98,
+    "chg_pct": 2.081153154055726
+   },
+   {
+    "name": "臺灣全市場新經濟產業指數",
+    "close": 3319.64,
+    "chg_pct": 2.0633168641027044
+   },
+   {
+    "name": "臺灣價值高息指數",
+    "close": 6903.2,
+    "chg_pct": 2.06248059494063
+   },
+   {
+    "name": "臺灣50指數",
+    "close": 36213.41,
+    "chg_pct": 2.0598593335535487
+   },
+   {
+    "name": "特選臺灣科技優息指數",
+    "close": 12711.21,
+    "chg_pct": 2.0277591828282038
+   },
+   {
+    "name": "臺灣ESG永續高股息等權重指數",
+    "close": 6464.65,
+    "chg_pct": 1.9722002265119887
+   },
+   {
+    "name": "臺灣資訊科技指數",
+    "close": 75846.53,
+    "chg_pct": 1.9663671707320418
+   },
+   {
+    "name": "臺灣就業99指數",
+    "close": 24512.41,
+    "chg_pct": 1.9514441077359779
+   },
+   {
+    "name": "特選臺灣產業龍頭存股等權重指數",
+    "close": 8543.18,
+    "chg_pct": 1.9483502806116215
+   },
+   {
+    "name": "小型股300指數",
+    "close": 11956.88,
+    "chg_pct": 1.9402692402786137
+   },
+   {
+    "name": "半導體類指數",
+    "close": 1331.33,
+    "chg_pct": 1.9293638458652618
+   },
+   {
+    "name": "臺灣公司治理100指數",
+    "close": 24637.83,
+    "chg_pct": 1.8659567395392207
+   },
+   {
+    "name": "中小型300指數",
+    "close": 14787.28,
+    "chg_pct": 1.8501707457850847
+   },
+   {
+    "name": "臺灣優選成長高股息指數",
+    "close": 12017.32,
+    "chg_pct": 1.8349634515684388
+   },
+   {
+    "name": "居家生活類指數",
+    "close": 98.13,
+    "chg_pct": 1.784047297998126
+   },
+   {
+    "name": "綠能環保類指數",
+    "close": 95.28,
+    "chg_pct": 1.740523224773094
+   },
+   {
+    "name": "食品類指數",
+    "close": 1929.4,
+    "chg_pct": 1.7127855301516615
+   },
+   {
+    "name": "汽車類指數",
+    "close": 284.05,
+    "chg_pct": 1.6606420672130584
+   },
+   {
+    "name": "臺灣高薪100指數",
+    "close": 20481.01,
+    "chg_pct": 1.6591766211307535
+   },
+   {
+    "name": "特選臺灣優利高填息30指數",
+    "close": 11591.71,
+    "chg_pct": 1.6365543013364237
+   },
+   {
+    "name": "其他電子類指數",
+    "close": 218.33,
+    "chg_pct": 1.5252266914671075
+   },
+   {
+    "name": "未含金融電子指數",
+    "close": 15277.08,
+    "chg_pct": 1.4951471661961868
+   },
+   {
+    "name": "臺灣優息存股指數",
+    "close": 5695.71,
+    "chg_pct": 1.48782743339968
+   },
+   {
+    "name": "臺灣璞玉永續指數",
+    "close": 4993.78,
+    "chg_pct": 1.4764931560295125
+   },
+   {
+    "name": "臺灣璞玉指數",
+    "close": 5329.26,
+    "chg_pct": 1.4755025448563108
+   },
+   {
+    "name": "臺股期貨指數",
+    "close": 20720.99,
+    "chg_pct": 1.4723562253891043
+   },
+   {
+    "name": "臺灣璞玉中小優選100指數",
+    "close": 4250.12,
+    "chg_pct": 1.377260649082368
+   },
+   {
+    "name": "貿易百貨類指數",
+    "close": 215.63,
+    "chg_pct": 1.3679954870251976
+   },
+   {
+    "name": "臺灣優選AI 50指數",
+    "close": 7374.22,
+    "chg_pct": 1.3655208058414692
+   },
+   {
+    "name": "特選臺灣高息動能指數",
+    "close": 9658.31,
+    "chg_pct": 1.3253280011078505
+   },
+   {
+    "name": "台灣永續價值指數",
+    "close": 11126.94,
+    "chg_pct": 1.2951686304641052
+   },
+   {
+    "name": "其他類指數",
+    "close": 257.47,
+    "chg_pct": 1.2346164432037066
+   },
+   {
+    "name": "特選臺灣璞玉中小精選80指數",
+    "close": 5253.63,
+    "chg_pct": 1.2254264426217354
+   },
+   {
+    "name": "臺灣趨勢動能高股息指數",
+    "close": 7411.57,
+    "chg_pct": 1.2209495272576198
+   },
+   {
+    "name": "臺灣IPO指數",
+    "close": 5637.62,
+    "chg_pct": 1.1480848208438532
+   },
+   {
+    "name": "臺灣高股息指數",
+    "close": 13330.44,
+    "chg_pct": 1.0722555580323645
+   },
+   {
+    "name": "臺灣多因子優選高股息30指數",
+    "close": 10345.88,
+    "chg_pct": 1.027571492043955
+   },
+   {
+    "name": "化學類指數",
+    "close": 148.05,
+    "chg_pct": 1.0097564303745754
+   },
+   {
+    "name": "特選臺灣高股息30指數",
+    "close": 6104.11,
+    "chg_pct": 1.0084111484535363
+   },
+   {
+    "name": "特選高息低波指數",
+    "close": 11854.02,
+    "chg_pct": 0.9776604127180288
+   },
+   {
+    "name": "水泥窯製類指數",
+    "close": 577.36,
+    "chg_pct": 0.8718136869507509
+   },
+   {
+    "name": "臺灣優選多因子30指數",
+    "close": 14089.44,
+    "chg_pct": 0.8259613196488935
+   },
+   {
+    "name": "特選臺灣科技高息成長指數",
+    "close": 7627.79,
+    "chg_pct": 0.7859086110373337
+   },
+   {
+    "name": "未含電子指數",
+    "close": 22663.76,
+    "chg_pct": 0.7615885501185637
+   },
+   {
+    "name": "台灣旗艦動能50指數",
+    "close": 8532.28,
+    "chg_pct": 0.7322089286515565
+   },
+   {
+    "name": "低波動股利精選30指數",
+    "close": 12489.54,
+    "chg_pct": 0.6183949123403476
+   },
+   {
+    "name": "觀光餐旅類指數",
+    "close": 92.71,
+    "chg_pct": 0.5749620308092673
+   },
+   {
+    "name": "特選臺灣環境永續高股息指數",
+    "close": 6707.62,
+    "chg_pct": 0.4578369189986553
+   },
+   {
+    "name": "鋼鐵類指數",
+    "close": 113.27,
+    "chg_pct": 0.39886544938840807
+   },
+   {
+    "name": "電腦及週邊設備類指數",
+    "close": 378.65,
+    "chg_pct": 0.36578577676464885
+   },
+   {
+    "name": "運動休閒類指數",
+    "close": 51.68,
+    "chg_pct": 0.2910925674364462
+   },
+   {
+    "name": "造紙類指數",
+    "close": 224.69,
+    "chg_pct": 0.29012676307802465
+   },
+   {
+    "name": "金融類日報酬反向一倍指數",
+    "close": 2279.52,
+    "chg_pct": 0.19956219395336205
+   },
+   {
+    "name": "化學生技醫療類指數",
+    "close": 156.65,
+    "chg_pct": 0.1342367680900125
+   },
+   {
+    "name": "臺灣永續高息中小型指數",
+    "close": 7168.23,
+    "chg_pct": -0.06343426119301832
+   },
+   {
+    "name": "生技醫療類指數",
+    "close": 95.8,
+    "chg_pct": -0.14592453616844026
+   },
+   {
+    "name": "水泥類指數",
+    "close": 116.49,
+    "chg_pct": -0.2312435765673304
+   },
+   {
+    "name": "金融保險類指數",
+    "close": 2933.34,
+    "chg_pct": -0.25774247514382953
+   },
+   {
+    "name": "臺灣生技指數",
+    "close": 4117.86,
+    "chg_pct": -0.3559528332248485
+   },
+   {
+    "name": "紡織纖維類指數",
+    "close": 481.82,
+    "chg_pct": -0.3742530446829151
+   },
+   {
+    "name": "建材營造類指數",
+    "close": 430.25,
+    "chg_pct": -0.46960303506985435
+   },
+   {
+    "name": "塑膠化工類指數",
+    "close": 994.23,
+    "chg_pct": -0.48245833541864513
+   },
+   {
+    "name": "特選臺灣金融高股息存股指數",
+    "close": 9476.4,
+    "chg_pct": -0.5406222350966772
+   },
+   {
+    "name": "金融類日報酬兩倍指數",
+    "close": 83147.39,
+    "chg_pct": -0.5734515009814367
+   },
+   {
+    "name": "臺灣精選高息指數",
+    "close": 7510.48,
+    "chg_pct": -0.6506897787866506
+   },
+   {
+    "name": "塑膠類指數",
+    "close": 314.77,
+    "chg_pct": -0.6940719941950446
+   },
+   {
+    "name": "臺指反向一倍指數",
+    "close": 1398.95,
+    "chg_pct": -2.115198925257844
+   },
+   {
+    "name": "電子類反向指數",
+    "close": 865.62,
+    "chg_pct": -2.4543610547667294
+   },
+   {
+    "name": "電子通路類指數",
+    "close": 312.71,
+    "chg_pct": -3.0446780144482655
+   },
+   {
+    "name": "橡膠類指數",
+    "close": 166.23,
+    "chg_pct": -3.371504970063366
+   }
+  ],
+  "sector_up": 124,
+  "sector_down": 16,
+  "institutional": {
+   "date": "2026-12-31",
+   "rows": [
+    {
+     "name": "自營商(自行買賣)",
+     "buy": 4458256025.0,
+     "sell": 3236134479.0,
+     "net": 1222121546.0
+    },
+    {
+     "name": "自營商(避險)",
+     "buy": 2482059295.0,
+     "sell": 1773619799.0,
+     "net": 708439496.0
+    },
+    {
+     "name": "投信",
+     "buy": 39601290606.0,
+     "sell": 39995837163.0,
+     "net": -394546557.0
+    },
+    {
+     "name": "外資及陸資(不含外資自營商)",
+     "buy": 189150952278.0,
+     "sell": 210622199264.0,
+     "net": -21471246986.0
+    },
+    {
+     "name": "外資自營商",
+     "buy": 0.0,
+     "sell": 0.0,
+     "net": 0.0
+    },
+    {
+     "name": "合計",
+     "buy": 235692558204.0,
+     "sell": 255627790705.0,
+     "net": -19935232501.0
+    }
+   ]
+  },
+  "institutional_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261231&response=json",
+  "margin": {
+   "date": "2026-12-31",
+   "margin_units": {
+    "today": 8546814.0,
+    "prev": 8533190.0
+   },
+   "short_units": {
+    "today": 211291.0,
+    "prev": 211361.0
+   },
+   "margin_value": {
+    "today": 421880970.0,
+    "prev": 420268850.0
+   },
+   "raw": []
+  },
+  "margin_url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?selectType=ALL&date=20261231&response=json"
+ },
+ "narrative": {}
+}
