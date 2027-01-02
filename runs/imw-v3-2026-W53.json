@@ -1,6 +1,6 @@
 {
- "run_id": "run-20270102T043320Z-8a86306c",
- "snapshot_id": "20270102T043320Z-8a86306c-weekly",
+ "run_id": "run-20270102T080023Z-6d1cef0d",
+ "snapshot_id": "20270102T080023Z-6d1cef0d-weekly",
  "as_of": "2026-12-31",
  "status": "PARTIAL_SUCCESS",
  "errors": [
@@ -14,5 +14,5 @@
   }
  ],
  "xlsx": true,
- "generated_at": "2027-01-02T04:33:20Z"
+ "generated_at": "2027-01-02T08:00:23Z"
 }

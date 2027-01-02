@@ -3,9 +3,9 @@
  "report_week": "2026-W53",
  "report_date": "2027-01-02",
  "data_as_of": "2026-12-31",
- "last_updated": "2027-01-02 12:33",
+ "last_updated": "2027-01-02 16:00",
  "status": "PARTIAL_SUCCESS",
  "url": "imw-v3-2026-W53/",
- "snapshot_id": "20270102T043320Z-8a86306c-weekly",
+ "snapshot_id": "20270102T080023Z-6d1cef0d-weekly",
  "engine_version": "IMW-IND-3.0.1"
 }
